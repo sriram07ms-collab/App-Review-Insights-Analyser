@@ -1,14 +1,6 @@
 {
   "weekly_counts": [
     {
-      "week_start_date": "2025-07-28",
-      "week_end_date": "2025-08-03",
-      "theme_counts": {
-        "unclassified": 1
-      },
-      "total_reviews": 1
-    },
-    {
       "week_start_date": "2025-11-17",
       "week_end_date": "2025-11-23",
       "theme_counts": {
@@ -17,47 +9,23 @@
       "total_reviews": 1
     },
     {
-      "week_start_date": "2026-10-19",
-      "week_end_date": "2026-10-25",
-      "theme_counts": {
-        "unclassified": 15,
-        "account_access": 1,
-        "payments": 4,
-        "glitches": 7,
-        "app_features": 1,
-        "user_experience": 1,
-        "account_management": 2,
-        "general_app_feedback": 5,
-        "fees": 6,
-        "market_conditions": 1,
-        "security_fraud": 1,
-        "trading_losses": 1,
-        "customer_support": 2,
-        "feature_requests": 2,
-        "slow": 5,
-        "trading_features": 1,
-        "account_features": 1,
-        "account_issues": 1
-      },
-      "total_reviews": 57
-    },
-    {
       "week_start_date": "2026-10-26",
       "week_end_date": "2026-11-01",
       "theme_counts": {
-        "unclassified": 14,
-        "payments": 6,
-        "product_dissatisfaction": 1,
-        "slow": 5,
-        "glitches": 9,
-        "investment_applications": 2,
-        "user_control_privacy": 1,
-        "feature_requests": 4,
-        "customer_support": 1,
-        "fees": 3,
-        "investment_product_rules": 1,
-        "user_interface_ux": 1,
-        "trading_features": 1,
+        "glitches": 23,
+        "fees": 4,
+        "product_offerings": 1,
+        "ipo_allotment": 2,
+        "payments": 4,
+        "account_onboarding": 1,
+        "feature_requests": 1,
+        "customer_support": 3,
+        "slow": 3,
+        "feature_design": 1,
+        "app_enhancements": 2,
+        "ui_ux_feedback": 1,
+        "trading_features": 2,
+        "payment_options": 1,
         "trading_experience": 1
       },
       "total_reviews": 50
@@ -66,23 +34,21 @@
       "week_start_date": "2026-11-02",
       "week_end_date": "2026-11-08",
       "theme_counts": {
-        "unclassified": 8,
-        "general_positive_feedback": 4,
+        "customer_support": 6,
+        "unclassified": 16,
         "compatibility_issues": 1,
         "feature_requests": 1,
-        "ease_of_use": 2,
-        "general_appreciation": 4,
-        "payments": 6,
+        "general_feedback": 7,
+        "payments": 3,
         "slow": 4,
         "fees": 5,
-        "customer_support": 3,
-        "glitches": 12,
-        "product_features": 1,
-        "installation_issues": 1,
+        "glitches": 6,
+        "trading_features": 2,
+        "app_access": 1,
         "payment_options": 1,
-        "app_features_ui": 1,
+        "app_features": 1,
         "financial_misconduct": 1,
-        "trading_experience": 1
+        "regulatory_compliance": 1
       },
       "total_reviews": 56
     },
@@ -90,167 +56,155 @@
       "week_start_date": "2026-11-09",
       "week_end_date": "2026-11-15",
       "theme_counts": {
-        "payments": 8,
-        "unclassified": 22,
-        "customer_support": 4,
-        "fees": 8,
+        "unclassified": 17,
+        "customer_support": 2,
+        "fees": 9,
+        "trading_features": 6,
         "data_privacy": 1,
-        "glitches": 5,
+        "glitches": 11,
         "account_onboarding": 1,
         "process_delays": 1,
-        "slow": 1,
-        "account_management": 1,
-        "user_interface_ux": 1,
-        "trading_features": 2
+        "slow": 2,
+        "ui_ux_design": 1,
+        "account_issues": 1,
+        "app_usability": 2,
+        "app_features": 1,
+        "payments": 1
       },
-      "total_reviews": 55
+      "total_reviews": 56
+    },
+    {
+      "week_start_date": "2026-11-16",
+      "week_end_date": "2026-11-22",
+      "theme_counts": {
+        "app_features": 2,
+        "payments": 19,
+        "fees": 7,
+        "account_management": 1,
+        "unclassified": 18,
+        "app_utility": 5,
+        "trading_features": 3,
+        "account_issues": 1,
+        "glitches": 5,
+        "customer_support": 3
+      },
+      "total_reviews": 64
     }
   ],
   "overall_counts": {
-    "unclassified": 60,
-    "slow": 16,
-    "account_access": 1,
-    "payments": 24,
-    "glitches": 33,
-    "app_features": 1,
-    "user_experience": 1,
-    "account_management": 3,
-    "general_app_feedback": 5,
-    "fees": 22,
-    "market_conditions": 1,
-    "security_fraud": 1,
-    "trading_losses": 1,
-    "customer_support": 10,
-    "feature_requests": 7,
-    "trading_features": 4,
-    "account_features": 1,
-    "account_issues": 1,
-    "product_dissatisfaction": 1,
-    "investment_applications": 2,
-    "user_control_privacy": 1,
-    "investment_product_rules": 1,
-    "user_interface_ux": 2,
-    "trading_experience": 2,
-    "general_positive_feedback": 4,
+    "slow": 10,
+    "glitches": 45,
+    "fees": 25,
+    "product_offerings": 1,
+    "ipo_allotment": 2,
+    "payments": 27,
+    "account_onboarding": 2,
+    "feature_requests": 2,
+    "customer_support": 14,
+    "feature_design": 1,
+    "app_enhancements": 2,
+    "ui_ux_feedback": 1,
+    "trading_features": 13,
+    "payment_options": 2,
+    "trading_experience": 1,
+    "unclassified": 51,
     "compatibility_issues": 1,
-    "ease_of_use": 2,
-    "general_appreciation": 4,
-    "product_features": 1,
-    "installation_issues": 1,
-    "payment_options": 1,
-    "app_features_ui": 1,
+    "general_feedback": 7,
+    "app_access": 1,
+    "app_features": 4,
     "financial_misconduct": 1,
+    "regulatory_compliance": 1,
     "data_privacy": 1,
-    "account_onboarding": 1,
-    "process_delays": 1
+    "process_delays": 1,
+    "ui_ux_design": 1,
+    "account_issues": 2,
+    "app_usability": 2,
+    "account_management": 1,
+    "app_utility": 5
   },
   "top_themes": [
     {
       "theme_id": "unclassified",
-      "count": 60
+      "count": 51
     },
     {
       "theme_id": "glitches",
-      "count": 33
+      "count": 45
     },
     {
       "theme_id": "payments",
-      "count": 24
+      "count": 27
     },
     {
       "theme_id": "fees",
-      "count": 22
-    },
-    {
-      "theme_id": "slow",
-      "count": 16
+      "count": 25
     },
     {
       "theme_id": "customer_support",
-      "count": 10
-    },
-    {
-      "theme_id": "feature_requests",
-      "count": 7
-    },
-    {
-      "theme_id": "general_app_feedback",
-      "count": 5
+      "count": 14
     },
     {
       "theme_id": "trading_features",
-      "count": 4
+      "count": 13
     },
     {
-      "theme_id": "general_positive_feedback",
-      "count": 4
+      "theme_id": "slow",
+      "count": 10
     },
     {
-      "theme_id": "general_appreciation",
-      "count": 4
+      "theme_id": "general_feedback",
+      "count": 7
     },
     {
-      "theme_id": "account_management",
-      "count": 3
-    },
-    {
-      "theme_id": "investment_applications",
-      "count": 2
-    },
-    {
-      "theme_id": "user_interface_ux",
-      "count": 2
-    },
-    {
-      "theme_id": "trading_experience",
-      "count": 2
-    },
-    {
-      "theme_id": "ease_of_use",
-      "count": 2
-    },
-    {
-      "theme_id": "account_access",
-      "count": 1
+      "theme_id": "app_utility",
+      "count": 5
     },
     {
       "theme_id": "app_features",
-      "count": 1
+      "count": 4
     },
     {
-      "theme_id": "user_experience",
-      "count": 1
+      "theme_id": "ipo_allotment",
+      "count": 2
     },
     {
-      "theme_id": "market_conditions",
-      "count": 1
+      "theme_id": "account_onboarding",
+      "count": 2
     },
     {
-      "theme_id": "security_fraud",
-      "count": 1
+      "theme_id": "feature_requests",
+      "count": 2
     },
     {
-      "theme_id": "trading_losses",
-      "count": 1
+      "theme_id": "app_enhancements",
+      "count": 2
     },
     {
-      "theme_id": "account_features",
-      "count": 1
+      "theme_id": "payment_options",
+      "count": 2
     },
     {
       "theme_id": "account_issues",
+      "count": 2
+    },
+    {
+      "theme_id": "app_usability",
+      "count": 2
+    },
+    {
+      "theme_id": "product_offerings",
       "count": 1
     },
     {
-      "theme_id": "product_dissatisfaction",
+      "theme_id": "feature_design",
       "count": 1
     },
     {
-      "theme_id": "user_control_privacy",
+      "theme_id": "ui_ux_feedback",
       "count": 1
     },
     {
-      "theme_id": "investment_product_rules",
+      "theme_id": "trading_experience",
       "count": 1
     },
     {
@@ -258,19 +212,7 @@
       "count": 1
     },
     {
-      "theme_id": "product_features",
-      "count": 1
-    },
-    {
-      "theme_id": "installation_issues",
-      "count": 1
-    },
-    {
-      "theme_id": "payment_options",
-      "count": 1
-    },
-    {
-      "theme_id": "app_features_ui",
+      "theme_id": "app_access",
       "count": 1
     },
     {
@@ -278,15 +220,23 @@
       "count": 1
     },
     {
+      "theme_id": "regulatory_compliance",
+      "count": 1
+    },
+    {
       "theme_id": "data_privacy",
       "count": 1
     },
     {
-      "theme_id": "account_onboarding",
+      "theme_id": "process_delays",
       "count": 1
     },
     {
-      "theme_id": "process_delays",
+      "theme_id": "ui_ux_design",
+      "count": 1
+    },
+    {
+      "theme_id": "account_management",
       "count": 1
     }
   ]
