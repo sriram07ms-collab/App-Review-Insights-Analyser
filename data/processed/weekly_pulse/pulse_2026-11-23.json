@@ -1,0 +1,31 @@
+{
+  "week_start": "2026-11-23",
+  "week_end": "2026-11-29",
+  "title": "Weekly Product Pulse: Nov 23 - Nov 29, 2026",
+  "overview": "This week's user feedback highlights critical friction points across authentication, payment transfers, and support responsiveness. Addressing these stability and service delivery issues is essential to prevent churn and restore user trust.",
+  "themes": [
+    {
+      "name": "Glitches & Bugs",
+      "summary": "Negative sentiment driven by authentication delays, missing trading charts, and crashing issues that disrupt core workflows."
+    },
+    {
+      "name": "Payments",
+      "summary": "Mixed sentiment focusing on frustrating delays in international USD transfers and high minimum deposit thresholds."
+    },
+    {
+      "name": "Customer Support",
+      "summary": "Extremely negative sentiment regarding slow response times, incorrect guidance, and premature ticket closures."
+    }
+  ],
+  "quotes": [
+    "Glitches & Bugs: the app has been easy to navigate however it was been crashing a lot recently",
+    "Payments: Disaster with USD transfer... Groww is holding onto your money (that too forex) dubiously.",
+    "Customer Support: support ticket response is pathetic"
+  ],
+  "actions": [
+    "Glitches & Bugs: Investigate biometric authentication overrides and resolve stock chart rendering bugs immediately.",
+    "Payments: Review international transfer workflows to reduce forex processing delays and re-evaluate minimum deposit barriers.",
+    "Customer Support: Audit support ticket handling processes to eliminate premature closures and incorrect account closure guidance."
+  ],
+  "word_count": 160
+}

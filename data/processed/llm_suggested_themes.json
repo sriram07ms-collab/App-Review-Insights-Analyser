@@ -1,121 +1,76 @@
 {
-  "suggested_at": "2026-11-23T12:50:13.030692+00:00",
-  "theme_count": 23,
+  "suggested_at": "2026-12-07T12:47:50.666011+00:00",
+  "theme_count": 14,
   "themes": [
-    {
-      "theme_id": "product_offerings",
-      "theme_name": "Product Offerings",
-      "description": "This theme covers feedback related to the quality, availability, or performance of specific investment products like mutual funds, stocks, or other financial instruments offered by the platform."
-    },
-    {
-      "theme_id": "ipo_allotment",
-      "theme_name": "IPO Allotment Issues",
-      "description": "Covers issues related to IPO application, allotment, and the success rate of receiving shares."
-    },
-    {
-      "theme_id": "account_onboarding",
-      "theme_name": "Account & Onboarding",
-      "description": "Covers issues related to account creation, KYC, mandatory permissions, and initial setup processes."
-    },
-    {
-      "theme_id": "feature_requests",
-      "theme_name": "Feature Requests",
-      "description": "Covers suggestions for new features, enhancements to existing functionalities, or missing tools."
-    },
-    {
-      "theme_id": "feature_design",
-      "theme_name": "Feature Design",
-      "description": "Concerns or feedback regarding the design, logic, or implementation of specific app features, rather than technical bugs or performance issues."
-    },
-    {
-      "theme_id": "app_enhancements",
-      "theme_name": "App Enhancements",
-      "description": "This theme covers requests for new features, improvements to existing functionalities, or suggestions to enhance the overall application experience."
-    },
-    {
-      "theme_id": "ui_ux_feedback",
-      "theme_name": "UI/UX Feedback",
-      "description": "This theme includes feedback related to the user interface, user experience, design elements, and layout of the application."
-    },
     {
       "theme_id": "trading_features",
       "theme_name": "Trading Features",
-      "description": "This theme covers requests for new trading tools, indicators, order types, or enhancements to existing trading functionalities."
+      "description": "Requests and feedback regarding specific trading tools, charts, asset availability, and platform features."
     },
     {
-      "theme_id": "payment_options",
-      "theme_name": "Payment Options",
-      "description": "This theme covers feedback and requests related to the availability, variety, and limitations of payment methods for funding accounts or making transactions."
-    },
-    {
-      "theme_id": "trading_experience",
-      "theme_name": "Trading Experience",
-      "description": "This theme covers user satisfaction or dissatisfaction with the overall trading experience, including the effectiveness, reliability, or quality of specific trading modules like options trading."
-    },
-    {
-      "theme_id": "compatibility_issues",
-      "theme_name": "Compatibility Issues",
-      "description": "This theme covers problems related to the application not being supported or functioning correctly on specific devices, operating systems, or software versions. It includes issues where the app fails to install or run due to system requirements."
-    },
-    {
-      "theme_id": "general_feedback",
-      "theme_name": "General Feedback",
-      "description": "General positive or negative comments about the application's overall quality, usability, or comparison to competitors, without specific issues."
-    },
-    {
-      "theme_id": "app_access",
-      "theme_name": "App Access",
-      "description": "This theme covers issues related to downloading, installing, logging in, or generally accessing the application."
-    },
-    {
-      "theme_id": "app_features",
-      "theme_name": "App Features",
-      "description": "This theme includes feedback, suggestions, or complaints about the availability, functionality, or design of specific features within the application."
-    },
-    {
-      "theme_id": "financial_misconduct",
-      "theme_name": "Financial Misconduct",
-      "description": "This theme covers reviews alleging fraud, unauthorized money loss, or other serious financial irregularities and trust issues with the platform."
-    },
-    {
-      "theme_id": "regulatory_compliance",
-      "theme_name": "Regulatory Compliance",
-      "description": "This theme covers concerns about the platform violating regulatory guidelines (e.g., SEBI), legal issues, or general trustworthiness and integrity of the service."
-    },
-    {
-      "theme_id": "data_privacy",
-      "theme_name": "Data Privacy",
-      "description": "Concerns related to personal data security, privacy breaches, and unauthorized sharing of user information."
-    },
-    {
-      "theme_id": "process_delays",
-      "theme_name": "Process Delays",
-      "description": "Complaints about the time taken for specific financial processes, such as SIP activation, account opening, or fund transfers."
-    },
-    {
-      "theme_id": "ui_ux_design",
-      "theme_name": "UI/UX Design",
-      "description": "Feedback related to the user interface, user experience, app design, and ease of navigation."
+      "theme_id": "privacy_concerns",
+      "theme_name": "Privacy Concerns",
+      "description": "Issues related to user data handling, data leaks, privacy, and unwanted promotional calls."
     },
     {
       "theme_id": "account_issues",
       "theme_name": "Account Issues",
-      "description": "This theme covers problems related to account access, verification, blocking, security, and general account management."
+      "description": "Problems related to account creation, onboarding, KYC verification, and login status."
     },
     {
-      "theme_id": "app_usability",
-      "theme_name": "App Usability",
-      "description": "This theme covers feedback related to the ease of use, intuitiveness, and overall user-friendliness of the application interface."
+      "theme_id": "account_features",
+      "theme_name": "Account Features",
+      "description": "Complaints or suggestions regarding specific app features, UI capabilities, and data availability."
     },
     {
-      "theme_id": "account_management",
-      "theme_name": "Account Management",
-      "description": "This theme covers feedback related to account setup, verification (KYC), profile updates, and other administrative account processes."
+      "theme_id": "feature_requests",
+      "theme_name": "Feature Requests",
+      "description": "User requests for new functionalities, tools, or enhancements within the application."
     },
     {
-      "theme_id": "app_utility",
-      "theme_name": "App Utility",
-      "description": "Covers general positive feedback, usefulness, and overall satisfaction with the application."
+      "theme_id": "missing_features",
+      "theme_name": "Missing Features",
+      "description": "Requests or inquiries regarding new features, tools, or functionalities available on competing platforms."
+    },
+    {
+      "theme_id": "account_security",
+      "theme_name": "Account Security",
+      "description": "Feedback related to login security, two-factor authentication, and account safety."
+    },
+    {
+      "theme_id": "ui_features",
+      "theme_name": "UI & Features",
+      "description": "Feedback related to user interface design, layout, and missing app features."
+    },
+    {
+      "theme_id": "account_onboarding",
+      "theme_name": "Account Onboarding",
+      "description": "Issues related to user signup, registration friction, and account creation processes."
+    },
+    {
+      "theme_id": "security_concerns",
+      "theme_name": "Security Concerns",
+      "description": "App security, privacy features, screenshot protections, and data safety concerns."
+    },
+    {
+      "theme_id": "geographical_restrictions",
+      "theme_name": "Geographical Restrictions",
+      "description": "Complaints or inquiries regarding app availability, regional blocks, or usage restrictions outside specific countries."
+    },
+    {
+      "theme_id": "slow",
+      "theme_name": "Performance and Lag",
+      "description": "Complaints about app sluggishness, freezing charts, and general slow performance."
+    },
+    {
+      "theme_id": "app_updates",
+      "theme_name": "App Updates",
+      "description": "Feedback and complaints regarding application updates, release notes, and changelogs."
+    },
+    {
+      "theme_id": "trading_fairness",
+      "theme_name": "Trading Fairness",
+      "description": "Complaints regarding profit-loss ratios, market manipulation, or fairness of trading outcomes."
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "week_start": "2026-11-09",
+  "week_end": "2026-11-15",
+  "title": "Weekly Product Pulse: Nov 9 - Nov 15, 2026",
+  "overview": "This week's product pulse highlights critical user friction across technical stability, payment reliability, and fee transparency. Glitches during live trading, unexpected penalty and brokerage charges, and payment processing failures are the primary drivers of negative user sentiment and require immediate cross-functional attention.",
+  "themes": [
+    {
+      "name": "Glitches & Bugs",
+      "summary": "Negative sentiment persists as users experience severe execution flaws, including premature stop-loss exits, app freezing, and order processing delays during live sessions."
+    },
+    {
+      "name": "Payments",
+      "summary": "Users express frustration over payment failures, indefinite processing loops on autopay mandates, unexpected penalty deductions, and delayed weekend withdrawals."
+    },
+    {
+      "name": "Fees & Charges",
+      "summary": "Dissatisfaction is high regarding unexpected deductions, high delivery brokerage, and a lack of upfront fee visibility that impacts overall trading returns."
+    }
+  ],
+  "quotes": [
+    "Glitches & Bugs: sl se pehle hi position exit ho jati hai",
+    "Payments: app crashes every time and the request shows 'processing' indefinitely",
+    "Fees & Charges: Heavy Brokarage charges.. Waste GTT Technology.. Only useful for MF"
+  ],
+  "actions": [
+    "Glitches & Bugs: Investigate root causes for order execution delays and premature stop-loss triggers during peak market hours.",
+    "Payments: Audit the autopay mandate workflow to resolve indefinite processing states and review automated penalty deduction triggers.",
+    "Fees & Charges: Improve pre-trade transparency by displaying estimated taxes, STT, and brokerage clearly on the order review screen."
+  ],
+  "word_count": 194
+}

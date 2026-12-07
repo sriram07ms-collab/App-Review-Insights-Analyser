@@ -1109,5 +1109,137 @@
       "One review distinctly conveyed a very negative general experience with the application."
     ],
     "candidate_quotes": []
+  },
+  "7b5d65639bd3c3ec0a33d18026c30aad37fdea1278711028659acc3d688b3609": {
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "key_points": [
+      "Users reported premature position exits occurring before stop-loss triggers.",
+      "Technical glitches include app freezing, abrupt stopping, hanging, and incorrect data or chart displays.",
+      "Execution issues involve price changes during entry and exit, delayed order processing, and unintended order placement behavior when dragging.",
+      "Server problems and login failures have been noted, leading to unresponsiveness during live market sessions."
+    ],
+    "candidate_quotes": [
+      "sl se pehle hi position exit ho jati hai",
+      "hang problem most of time",
+      "app chart glitch"
+    ]
+  },
+  "7ab2c221da426a3290a29aa3c045f2e62cb22d3035a031f52749c30782ac3bbd": {
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "key_points": [
+      "Users report issues with autopay mandates failing, crashing the app, or getting stuck in indefinite processing states.",
+      "Complaints exist regarding unexpected penalty charges of 500 rupees despite having sufficient balance during SIP auto-debits.",
+      "Delays in fund withdrawals over weekends and extended activation periods for mutual fund SIPs (5 to 10 days) cause user frustration."
+    ],
+    "candidate_quotes": [
+      "grow terminal wale penalty ke naam per 500 rupiya kat liye hai",
+      "app crashes every time and the request shows 'processing' indefinitely",
+      "if I sell my stock Friday i get withdraw on Monday"
+    ]
+  },
+  "8bb1daf2ad68c5b8cb635e2afaf9539fb6e12af59b4bb870b4c28d8b2525f2e0": {
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "key_points": [
+      "Users frequently report that brokerage and delivery charges are higher on this platform compared to competitors.",
+      "Hidden or unexpected deductions, including high taxes and bounce charges for failed SIPs, diminish overall investment returns.",
+      "Customers express frustration over the lack of upfront fee visibility, such as seeing hidden government duties and brokerage costs only after trades are completed.",
+      "Additional fees apply to specific actions like selling stocks or processing amount withdrawals."
+    ],
+    "candidate_quotes": [
+      "Heavy Brokarage charges.. Waste GTT Technology.. Only useful for MF",
+      "high charges in delevery",
+      "the stt and other duties take so much on the trades that it ended in a loss"
+    ]
+  },
+  "89fa6efbe1189d95eff2974fcf45cd4c3b69a7c134a77dbb4afb9ec2340920cb": {
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "key_points": [
+      "Users reported calculation discrepancies in portfolio values and mutual fund amounts displayed across different checks.",
+      "Critical trading issues occurred, including inability to close F&O trades during crucial final minutes and orders getting stuck.",
+      "Technical glitches affected intraday buy and sell actions, script visibility in trending menus, and chart customization auto-saving features."
+    ],
+    "candidate_quotes": [
+      "my portfolio from 5 days visible amount and available amount is totally different approximately around one lakh above please fix this type of glitches",
+      "not able to close f&O trade in last minute. and next day is expiry",
+      "whatever we do on charts it doesn't get saved whether its drawing or theme, or anything."
+    ]
+  },
+  "047df8dea676dc5198def7b3e1c83ba4c3a407f2fbc515ffbd16a0b41ccce18e": {
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "key_points": [
+      "Users frequently express dissatisfaction with high brokerage fees, taxes, and GST charges compared to competitors.",
+      "Concerns were raised regarding hidden or opaque fees, such as DP charges discovered only after reviewing contract notes.",
+      "Specific complaints highlight high exit-trade costs, MTF charges, and per-order rates eating into profits."
+    ],
+    "candidate_quotes": [
+      "Tomuch of gst charge when we withdraw",
+      "hidden charges ... not showing DP charges while selling a stock",
+      "government tax or inka charge apke profit ko kha jate hai"
+    ]
+  },
+  "7350fa8285600ef1b87f980bf9ebfeaaa239fbcd419155aa0331f9693f13cc7b": {
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "key_points": [
+      "Users report significant delays when withdrawing funds from the platform.",
+      "Adding money for international or U.S. stock transactions takes several days, causing user frustration.",
+      "Concerns were raised regarding high brokerage fees and unexpected minimum limits for top-ups.",
+      "Users experienced issues with wallet withdrawals during weekends and non-business days."
+    ],
+    "candidate_quotes": [
+      "The withdrawal process takes far too long.",
+      "The time taken to add money is 3 to 5 days is insane.",
+      "Saturday/Sunday wallet money not withdrawal available."
+    ]
+  },
+  "4921ccbd47ba0caa1dec4e4c6f9ce620db7bbfa935b91713145fe0a2325583c9": {
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "key_points": [
+      "Users reported authentication issues where fingerprint unlock is delayed or overridden by face unlock.",
+      "Technical glitches include missing 5-minute stock charts and the inability to access trading view charts.",
+      "Some users experienced frequent app crashes preventing access for multiple days.",
+      "Portfolio view mode preferences, such as percentage versus actual amount, fail to persist across app restarts."
+    ],
+    "candidate_quotes": [
+      "the groww app purposefully delaying fingerprint unlock is a downside for me",
+      "worst application last one month 5 minutes chart not available in stock",
+      "the app has been easy to navigate however it was been crashing a lot recently"
+    ]
+  },
+  "3633e53daaa8713130f056479c45a47ef0fdc00eb6c1ad7aa32bd77a2a7ab91a": {
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "key_points": [
+      "Users reported significant delays and extended timelines with international USD transfers and forex transactions.",
+      "Concerns were raised regarding withdrawal issues, portfolio valuations, and the responsiveness of issue resolution.",
+      "Requests were made for better payment controls, such as the ability to remove UPI IDs during IPO mandate selections.",
+      "Some customers found the minimum deposit requirement of 1000 USD to be excessively high."
+    ],
+    "candidate_quotes": [
+      "Disaster with USD transfer... Groww is holding onto your money (that too forex) dubiously.",
+      "1000 USD minimum deposit is too high",
+      "please give option for removing upi id from ipo application at the time of selection of upi id for mandate"
+    ]
+  },
+  "c8508e76d85a1049ee12836e4b782c944089e1aced50b153102b789818620075": {
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "key_points": [
+      "Users reported long delays in account reactivation and resolution times.",
+      "Several customers highlighted incorrect guidance provided by support staff regarding account closures.",
+      "Some complaints mention tickets being prematurely marked as resolved without satisfactory solutions.",
+      "A subset of users experienced difficulty in getting assistance for specific services like US stocks."
+    ],
+    "candidate_quotes": [
+      "support team ko koi solution nhi mil Raha",
+      "Support first wrongly wrote that deleting my Indian Demat would deactivate it.",
+      "support ticket response is pathetic"
+    ]
   }
 }
