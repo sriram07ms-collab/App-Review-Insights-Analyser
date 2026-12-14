@@ -1,435 +1,99 @@
 [
   {
-    "review_id": "ccdc3272-fd9d-41e3-8b37-cde00819ad8e",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review talks about trading and growing money, which relates to the payments and investing domain."
-  },
-  {
-    "review_id": "02ceaeb7-0607-43ad-9203-212c46fa9f95",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "Positive general app feedback is assigned to glitches by default when no specific theme applies."
-  },
-  {
-    "review_id": "c3d18c46-4ce6-4525-94f8-f0edcc104628",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "Mentions investment, which is closely related to money movement and payments."
-  },
-  {
-    "review_id": "ef654d46-50fc-4756-8bf6-309142e6f36c",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "UI appearance feedback is categorized under glitches as it relates to interface functionality."
-  },
-  {
-    "review_id": "11d6f730-b4fa-445d-9e81-1eff758f9397",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "General app quality feedback is mapped to glitches as a default operational theme."
-  },
-  {
-    "review_id": "5f93790f-e0d9-4843-9a2d-fed282cdeed4",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "Refers to how the app is working, which aligns with functional performance."
-  },
-  {
-    "review_id": "2fc7938e-720f-40e1-b805-aae8e12ba6bd",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "General positive sentiment about the app is mapped to glitches as the default category."
-  },
-  {
-    "review_id": "167c37a4-f34a-4da4-a16e-d217d100586e",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "Being irritated points towards a frustrating experience, commonly caused by performance lag or slowness."
-  },
-  {
-    "review_id": "472cfaf9-710b-4627-8c9c-43274d56b771",
-    "theme_id": "customer_support",
-    "theme_name": "Customer Support",
-    "reason": "The review complains about poor customer care support and unresponsive assistance with account updates."
-  },
-  {
-    "review_id": "f82a9025-5dcc-4b5b-99ee-50fc08fcd487",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review discusses issues with autopay deductions, transaction failures, and unexpected penalty charges."
-  },
-  {
-    "review_id": "fcee3463-2f71-4870-b93c-89ab531f5843",
-    "theme_id": "trading_features",
-    "theme_name": "Trading Features",
-    "reason": "The reviewer requests new features for viewing global stock prices and charts."
-  },
-  {
-    "review_id": "4d863bb5-d9c0-433a-a440-05854030e8df",
-    "theme_id": "customer_support",
-    "theme_name": "Customer Support",
-    "reason": "The review explicitly expresses dissatisfaction with the quality of customer service."
-  },
-  {
-    "review_id": "01d5c0c7-c769-45a2-8610-a1971821aac1",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "General dissatisfaction with the platform often stems from functional issues or broken features."
-  },
-  {
-    "review_id": "d07d8c9e-2022-4f68-b5e5-4e8557943506",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The review mentions high brokerage charges and transaction costs."
-  },
-  {
-    "review_id": "1b1fa820-9902-4556-967b-f24a860463ea",
-    "theme_id": "customer_support",
-    "theme_name": "Customer Support",
-    "reason": "Positive feedback lacking specific context defaults to customer support as the primary point of contact."
-  },
-  {
-    "review_id": "f7077b94-6925-469b-b60c-d70ad9741c36",
-    "theme_id": "privacy_concerns",
-    "theme_name": "Privacy Concerns",
-    "reason": "The review raises concerns about user data privacy and receiving spam calls after creating an account."
-  },
-  {
-    "review_id": "98530a08-d757-4c62-8007-0b81ffa70249",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The user complains specifically about heavy brokerage charges."
-  },
-  {
-    "review_id": "1268106c-9672-48f6-980a-e0a7f8027cc5",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The user mentions concerns regarding taxes and money deduction during intraday trading."
-  },
-  {
-    "review_id": "7f4b78fe-07ee-4be5-be27-2d634800679e",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review points out a functional defect where positions exit before the stop-loss is reached."
-  },
-  {
-    "review_id": "e05312f2-1831-49ad-8c10-ee07f43d34f6",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The user complains about order execution flaws where positions exit prematurely before stop-loss."
-  },
-  {
-    "review_id": "a93f9aab-0328-4a29-95f1-9f8a81cceceb",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The user explicitly mentions high charges for delivery trades."
-  },
-  {
-    "review_id": "df48ef61-151b-422d-855b-c1f34c812520",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "Ease of use reflects the smooth functioning and lack of functional bugs in the app."
-  },
-  {
-    "review_id": "fe9acda9-4b38-44f9-9efd-6223941fb21a",
-    "theme_id": "account_issues",
-    "theme_name": "Account Issues",
-    "reason": "The user is facing issues with account creation status and onboarding loops."
-  },
-  {
-    "review_id": "66673e93-9616-40ff-8165-2234ca257566",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review mentions order execution price discrepancies and frequent app hanging issues."
-  },
-  {
-    "review_id": "cad40c72-3b13-4368-9907-e22513b0c812",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review discusses delays in mutual fund SIP activation times, relating to transaction processing."
-  },
-  {
-    "review_id": "323c0f9e-d97f-4221-892c-1d003846376f",
-    "theme_id": "account_features",
-    "theme_name": "Account Features",
-    "reason": "The user complains about missing features and information in the US investment watchlist section."
-  },
-  {
-    "review_id": "cc58215a-063c-4012-8272-c610fd22c715",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "The reviewer explicitly mentions that the app is very slow, pausing, and buffering."
-  },
-  {
-    "review_id": "d13ec4f5-1c96-4c1d-894a-a1dd7073c15a",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "Stockbroking inherently relates to trading, orders, and money movement under payments."
-  },
-  {
-    "review_id": "291b4667-0c26-49fd-831a-529d812a0a1d",
-    "theme_id": "account_features",
-    "theme_name": "Account Features",
-    "reason": "The user is dissatisfied with the portfolio dashboard design and user interface layout."
-  },
-  {
-    "review_id": "c54fb496-0613-4885-8ef6-52d4ed2959cb",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The reviewer is upset about heavy penalty charges applied due to SIP autopay failures."
-  },
-  {
-    "review_id": "72aad1cf-e495-4835-80e1-6689e2398bc1",
-    "theme_id": "customer_support",
-    "theme_name": "Customer Support",
-    "reason": "The review complains about poor and slow customer care service."
-  },
-  {
-    "review_id": "1f871de2-363b-4ef9-a129-8eb6e2092f45",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The user reports order execution errors, server issues, and shares automatically reappearing in holdings."
-  },
-  {
-    "review_id": "65cc589d-2873-4475-9449-38a1f52c862f",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review explicitly mentions a chart glitch in the app."
-  },
-  {
-    "review_id": "d98dbba5-7f4f-4d8b-9362-4a6d70ad6208",
-    "theme_id": "feature_requests",
-    "theme_name": "Feature Requests",
-    "reason": "The user is requesting a new trading feature for trailing stop loss in delivery trading."
-  },
-  {
-    "review_id": "e44abb04-2cbb-4d90-8600-034dd311565f",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review reports a functional defect regarding strike price selection in scalper mode."
-  },
-  {
-    "review_id": "4caac4e2-85ed-4b28-9d06-5aef8927c63d",
-    "theme_id": "customer_support",
-    "theme_name": "Customer Support",
-    "reason": "The user complains about unresolved account blocks and unresponsive customer support."
-  },
-  {
-    "review_id": "7008bc0a-4f52-4ddf-b4c0-2cd416f1e8f9",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "Mention of chart features working well relates to app functionality and glitches."
-  },
-  {
-    "review_id": "5894cc09-914b-418e-bd2a-448cdd76fe03",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "Humorous comment about wealth generation connects to trading and investment portfolios."
-  },
-  {
-    "review_id": "c95b865a-b038-451b-bba2-31ddd6a1ba12",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "The user explicitly complains that the application charts are lagging."
-  },
-  {
-    "review_id": "56bc67e8-facd-4f96-91c4-990822b86a24",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review describes order processing delays and incorrect order type defaults."
-  },
-  {
-    "review_id": "a950b24d-0760-4ca4-9899-b36e327a6e57",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The review discusses unexpected government taxes and brokerage charges affecting trade profitability."
-  },
-  {
-    "review_id": "512d8281-3e31-4786-b1c3-d4b8544d520f",
-    "theme_id": "customer_support",
-    "theme_name": "Customer Support",
-    "reason": "The reviewer complains about slow response times alongside app performance issues."
-  },
-  {
-    "review_id": "fd4f545b-ccce-4128-b90d-4ad49248c595",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The app stops abruptly, indicating functional defects and crashes."
-  },
-  {
-    "review_id": "645a4d62-f91c-428e-80d7-97552d7985e5",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "User-friendly interface pertains to the overall performance and lack of bugs in the app."
-  },
-  {
-    "review_id": "9e67a320-0088-421d-bb6f-64d7fd61a932",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "Reference to the share market and being a first-time app relates directly to trading and investments."
-  },
-  {
-    "review_id": "39bdb5f7-a336-495b-9156-2c19a263f665",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The user explicitly complains about high brokerage charges compared to other platforms."
-  },
-  {
-    "review_id": "e30c523f-ccc1-4c8f-98eb-8065f9e9fb81",
-    "theme_id": "missing_features",
-    "theme_name": "Missing Features",
-    "reason": "The reviewer is requesting a specific new feature that is currently unavailable."
-  },
-  {
-    "review_id": "538a4f22-09f4-455b-9683-c92bc89abe56",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The user reports an unwanted behavior in order placement functionality."
-  },
-  {
-    "review_id": "5811dea8-56c7-4855-858f-720e151e8b52",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review reports app malfunction, incorrect data, and login failures after an update."
-  },
-  {
-    "review_id": "c52b8fe0-b76d-48e4-8c97-298e3d0c3e07",
-    "theme_id": "feature_requests",
-    "theme_name": "Feature Requests",
-    "reason": "The user is requesting new features like chart template saving and tablet compatibility."
-  },
-  {
-    "review_id": "6e27c272-fa6d-4add-a2d8-f6aeb8e80c4b",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The user complains that the broker charges are too high."
-  },
-  {
-    "review_id": "8f300c56-cbb9-41f4-b8f4-86b9cb64b0b5",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review expresses general difficulty using the app, which typically points to functional usability or glitch issues."
-  },
-  {
-    "review_id": "80af4fb8-6311-4e8d-855b-14d7a0868f2a",
-    "theme_id": "feature_requests",
-    "theme_name": "Feature Requests",
-    "reason": "The user suggests adding MTF support for ETFs, which is a feature request."
-  },
-  {
-    "review_id": "e8a5d502-b287-4229-8bae-5c2db7cb58f3",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The positive review mentions future financial investments which relates to money movement and payments."
-  },
-  {
-    "review_id": "6b4fb13d-1d68-4023-9f41-0b2b6a172a38",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review discusses delays and limitations regarding fund withdrawals."
-  },
-  {
-    "review_id": "dba7a79d-c75f-41a4-85fa-39b0f480c85e",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review mentions issues with Autopay mandate setup and settlement processing."
-  },
-  {
     "review_id": "54abbf58-6b91-4dd7-b20a-61810b58fdff",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review talks about growing investors and financial information related to trades and balances."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The review praises the informative nature of the service, which aligns best with support and guidance aspects."
   },
   {
     "review_id": "5a6d5bd5-d2cb-4fb4-b04e-ff413f3bf397",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review highlights mutual funds and long-term investments, which fall under money movement and trades."
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review mentions the app interface usability, closely related to overall app functionality and feature performance."
   },
   {
     "review_id": "4703409f-fde4-4a25-9656-a4ae3163c010",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The user is inquiring about the timeline for receiving a refunded amount, which relates to transaction and money return issues."
+    "reason": "The user is inquiring about the return of their funds, which relates to transaction and withdrawal reliability."
   },
   {
     "review_id": "4987b1ed-c77b-4405-80aa-f72356bd7c95",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "Mentions the stock market, which is directly related to trades and investments."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The user mentions verification, which is categorized under customer support processes."
   },
   {
     "review_id": "f599f165-faf2-4f8d-8074-bedd1d4dae06",
     "theme_id": "account_issues",
     "theme_name": "Account Issues",
-    "reason": "The user is requesting an online option to complete their KYC process."
+    "reason": "The user is requesting an online option for re-completing KYC verification."
   },
   {
     "review_id": "819f5fc8-7943-40e9-bc87-277ef038505d",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "A general positive statement assigned to glitches as a default operational category when no specific issue is detailed."
+    "reason": "General positive feedback about app performance and functionality without specific issues."
   },
   {
     "review_id": "9c3ea1e0-2b00-4686-89ea-c7b0e3e21c73",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "General usability praise assigned to the glitches theme for classification completeness."
+    "reason": "General positive sentiment about app usefulness and working features."
   },
   {
     "review_id": "236532a1-568a-4bf2-9c79-ef5b8ccd039e",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "Mentions trading ('ट्रेडिंग'), which falls under orders, trades, and money movement."
+    "reason": "The text refers to trading, which relates to money movement and orders."
   },
   {
     "review_id": "d41110b7-42cd-4745-b35d-4bdc61890510",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The user provided a general positive remark about the helpfulness of the service."
+    "reason": "General helpfulness of the platform is associated with service quality."
   },
   {
     "review_id": "f1e6d5be-f337-4073-a156-2fb458b25cdf",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The review expresses a general sentiment about starting with the platform."
+    "reason": "Mentions starting out as a new user, which relates to account onboarding and support guidance."
   },
   {
     "review_id": "be964805-e61d-449f-9701-365e430da0df",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The user reported a general good experience with the platform."
+    "reason": "General positive sentiment is mapped to customer support as default service satisfaction."
   },
   {
     "review_id": "083cdc62-98e3-44c8-b056-afc28864bd21",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user is requesting specific charting tools and indicator edits for technical analysis."
+    "reason": "The user is requesting specific chart tools and layout enhancements for trading analysis."
   },
   {
     "review_id": "4f2fb976-b514-43e5-b5b5-accf00b45e95",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The user expressed general satisfaction and encouragement."
+    "reason": "General praise for the service is assigned to customer support."
   },
   {
     "review_id": "4093078f-d912-46e0-9b5d-120ced3457bd",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user suggests overall improvements to the trading terminal."
+    "reason": "The review suggests general improvements needed for the trading terminal."
   },
   {
     "review_id": "e35caad8-3960-4cd8-88c9-47decb5514ad",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user is asking for the addition of PCR ratio metrics at specific strike prices."
+    "reason": "The user is requesting the addition of a PCR ratio feature at strike prices."
   },
   {
     "review_id": "96b59fc8-5aa0-469a-98fa-b0dac44a9e87",
-    "theme_id": "account_security",
-    "theme_name": "Account Security",
-    "reason": "The review highlights the security and login features of the application."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "Login mentions are categorized under customer support per hints."
   },
   {
     "review_id": "bbec833f-e3f9-425a-9610-5f19729c7731",
@@ -441,139 +105,139 @@
     "review_id": "20810cb4-7ea8-4984-b5aa-f481be064246",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user complains about portfolio amount discrepancies and functional glitches."
+    "reason": "The user complains about incorrect portfolio balance calculations and app glitches."
   },
   {
     "review_id": "899a7d2e-11c5-4a7c-bab5-6d5312a37bbf",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The reviewer highlights calculation mismatches in mutual funds due to app issues."
+    "reason": "The review highlights incorrect calculations and mismatched amounts displaying in mutual funds."
   },
   {
     "review_id": "f79f3fbc-4702-4728-b364-245b4118c6a8",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user experienced order placement errors when unable to close an F&O trade."
+    "reason": "The user experienced order placement errors preventing them from closing an F&O trade."
   },
   {
     "review_id": "1ceadc86-62e3-442a-8744-4f0a7ddd1f12",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The reviewer complains about a lack of response during an emergency financial loss."
+    "reason": "The reviewer complains about a lack of response during an emergency."
   },
   {
     "review_id": "c7eaef86-6864-403f-9e12-55f81d20759a",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The customer highlights poor service quality and excessively long wait times on phone support."
+    "reason": "The user reports poor customer service quality and extremely long call wait times."
   },
   {
     "review_id": "c95713bb-112b-4e3d-b5af-d34a3fb3313a",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review mentions that orders get stuck along with poor customer care."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The reviewer mentions zero customer care support and orders getting stuck."
   },
   {
     "review_id": "e0b0d593-1498-42af-a984-df41824ac5dd",
     "theme_id": "slow",
     "theme_name": "Slow Performance",
-    "reason": "The user complains about lagging interface, delayed execution, high charges, and bad service."
+    "reason": "The review mentions laggy interface and order execution delays along with high charges and poor service."
   },
   {
     "review_id": "0c446543-5002-41c1-9d88-38b9c1035cdb",
     "theme_id": "ui_features",
-    "theme_name": "UI & Features",
+    "theme_name": "UI Features",
     "reason": "The user is requesting a feature to sort stocks chronologically."
   },
   {
     "review_id": "a4603a02-eaa0-49a6-a4d7-988166bd9b2c",
     "theme_id": "ui_features",
-    "theme_name": "UI & Features",
-    "reason": "The user wants more detailed profit breakdowns in their portfolio view."
+    "theme_name": "UI Features",
+    "reason": "The user wants more detailed profit breakdown information in their portfolio."
   },
   {
     "review_id": "7f5595cd-ef77-4661-93d8-17e01ac81284",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review explicitly mentions frustration regarding GST charges and fee transparency on withdrawals."
+    "reason": "The review explicitly complains about GST charges and lack of clarity during withdrawals."
   },
   {
     "review_id": "5127879d-4d04-422a-a70d-b47cebedf544",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user is reporting functional defects where saved or searched scripts fail to show up in specific market menus."
+    "reason": "The review reports search and display bugs regarding stocks not showing up in trending lists."
   },
   {
     "review_id": "f9a4cc49-1e01-4183-a2d6-3c03fc9ecdbd",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review talks about brokerage plans and trading cost options."
+    "reason": "The review discusses the availability and structure of brokerage plans for traders."
   },
   {
     "review_id": "5a13df07-fcc1-46a2-a94c-3d0f1fa860ae",
-    "theme_id": "account_onboarding",
-    "theme_name": "Account Onboarding",
-    "reason": "The user complains about the account creation process, forced registration, and lengthy information requests."
+    "theme_id": "onboarding",
+    "theme_name": "Onboarding & Signup",
+    "reason": "The review complains about forced account creation and a lengthy signup process."
   },
   {
     "review_id": "31811867-bb62-42ea-bf6a-a8e4b68d0dd1",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review primarily complains about long withdrawal processing times and high fees."
+    "reason": "The reviewer complains about delayed withdrawal processes and high brokerage fees."
   },
   {
     "review_id": "315c5342-881a-4843-b1e4-2f227647a49a",
-    "theme_id": "ui_features",
-    "theme_name": "Unclassified",
-    "reason": "The user requests changes to trading lot purchase limits, which pertains to trading features and restrictions."
+    "theme_id": "trading_limits",
+    "theme_name": "Trading Limits",
+    "reason": "The review focuses on restrictions related to F&O lot purchase limits."
   },
   {
     "review_id": "6b360cd1-3e37-42b9-a27b-9e6cfd788c7a",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The phrase 'Nice working' relates to the functional performance of the application."
+    "reason": "Working of the app functionality relates to glitches and performance."
   },
   {
     "review_id": "3f2684ca-6c21-487c-b3e8-94c4c4799cec",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user explicitly complains about hidden charges."
+    "reason": "The review explicitly mentions unexpected financial costs and hidden charges."
   },
   {
     "review_id": "8718d48a-56ad-47e6-bd0f-dfe6387b353e",
     "theme_id": "security_concerns",
     "theme_name": "Security Concerns",
-    "reason": "The user raises concerns regarding screenshot privacy and requests security protection features."
+    "reason": "The review discusses privacy risks and requests screenshot protection features."
   },
   {
     "review_id": "0b09b39c-d850-4bb6-950d-1eb83575195b",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user complains about losing money and financial fraud related to monetary transactions and funds."
+    "reason": "Complaints about losing money and financial ecosystem charges map best to fees and financial concerns."
   },
   {
     "review_id": "d9a73904-951f-4d9a-a8a1-6bf6c121cd6b",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user is reporting functional problems specifically with intraday buy and sell actions."
+    "reason": "The review highlights functional problems when trying to execute intraday buy and sell orders."
   },
   {
     "review_id": "977ac19c-b8a7-4709-aef3-4c0c059210e9",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The review primarily criticizes the delayed and poor responses from customer service, alongside mentions of fees and execution delays."
+    "reason": "The review complains about unresponsive customer service and delayed assistance."
   },
   {
     "review_id": "63a97d32-0ea9-4fb1-b89f-fd6e8eb6d55b",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The review is a brief positive statement without specific technical complaints."
+    "reason": "Ambiguous positive statement is defaulted to general customer experience."
   },
   {
     "review_id": "9933e9cc-2c70-436a-a895-a61f8da6ccdc",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review discusses limits and issues related to topping up funds."
+    "reason": "The review addresses limits and issues related to topping up funds."
   },
   {
     "review_id": "bad634e1-360f-4f4a-9168-4935c144d801",
@@ -583,393 +247,393 @@
   },
   {
     "review_id": "dbb10a18-fdfd-4915-842e-63a90cd950fa",
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "reason": "The user expresses dissatisfaction with the app's overall financial value and quality."
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "General negative feedback about app quality is categorized under glitches."
   },
   {
     "review_id": "a8185ee1-931e-4d56-94e8-47edfc938a99",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user is complaining about hidden DP charges and lack of transparency regarding selling fees."
+    "reason": "The user is complaining about hidden DP charges and unexpected costs when selling stocks."
   },
   {
     "review_id": "ec936701-446e-4d90-b972-1deb27b7c717",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "General positive feedback about the trading application's core functionality."
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "Trading app references relate closely to money movement and trades."
   },
   {
     "review_id": "fc8d3386-74a5-4925-9bc0-645ff92c48a8",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user mentions that the brokerage charges are too high."
+    "reason": "The review mentions that the brokerage charges are too high."
   },
   {
     "review_id": "0edad193-5b84-4584-a579-e88762f76e82",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user is reporting a functional error showing 'something went wrong'."
+    "reason": "The user reports experiencing a functional 'something went wrong' error message."
   },
   {
     "review_id": "357e2284-c2a5-4ed3-9afa-1a51ecb130b2",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The review directly criticizes the quality of customer service."
+    "reason": "The user explicitly complains about poor customer service quality."
   },
   {
     "review_id": "1279d432-3168-496c-8f5f-f91be5c3909e",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "Trust issues with a broker often relate to financial reliability and money movement."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "Trust issues often relate to company reliability and customer service reassurance."
   },
   {
     "review_id": "2965ea41-0938-4d0d-b2fc-f45c2636d442",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user complains that the exit charges for trades are high."
+    "reason": "The reviewer explicitly mentions that charges at the exit of trades are high."
   },
   {
     "review_id": "f6fb30e5-e00d-46b9-bbe4-4d31f26546ca",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "User interface feedback is categorized under functional features."
+    "reason": "The review comments on the functional user interface design."
   },
   {
     "review_id": "9b168a87-309a-462a-91e7-d04b7d880ede",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user reports functional defects where chart drawings and themes fail to save or auto-sync."
+    "reason": "The review complains about functional defects where chart drawings and themes fail to save automatically."
   },
   {
     "review_id": "9ef8bb0f-3d95-4761-88c8-7e988a0055bf",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user is requesting a specific trading functionality for commodity trading."
+    "reason": "The user is requesting a new trading feature for commodity trading."
   },
   {
     "review_id": "72cf157f-ae5f-4126-a177-fc85f2175079",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review complains about long settlement delays and funds taking days to get credited when adding money."
+    "reason": "The review complains about long settlement delays and funds taking days to be credited when adding money."
   },
   {
     "review_id": "99f4a670-20ed-4972-8e9b-05a2af5521eb",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "General appreciation of the app performance and functionality."
+    "reason": "General positive feedback about the application functionality."
   },
   {
     "review_id": "306c910b-37d1-45e7-8bef-72855987c2d0",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user expresses concern over high margin trade financing charges."
+    "reason": "The reviewer expresses concern over high MTF charges."
   },
   {
     "review_id": "ad5799aa-b324-4f07-ac70-246ce8eef470",
     "theme_id": "slow",
     "theme_name": "Slow Performance",
-    "reason": "The user complains about network connection issues and loading problems leading to missed trades."
+    "reason": "The review highlights network issues and performance hiccups leading to missed trading opportunities."
   },
   {
     "review_id": "679c975b-b50e-42de-893d-0022512b2a88",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "General positive review regarding app functionality."
+    "reason": "General positive sentiment regarding app performance."
   },
   {
     "review_id": "3beff404-3f4c-48e7-b7b0-82452d87390d",
-    "theme_id": "trading_features",
-    "theme_name": "Trading Features",
-    "reason": "The user is requesting a specific feature to save chart layouts on tradingview."
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The user is requesting a new feature to save chart layouts on TradingView."
   },
   {
     "review_id": "e9039822-c3d5-482e-846a-633fd9cf4958",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "General positive sentiment toward the application."
+    "reason": "General appreciation of the app experience."
   },
   {
     "review_id": "7cafb3fb-1c4b-406a-987f-46a458bc9961",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review mentions brokerage and taxes."
+    "reason": "The user specifically mentions concerns regarding brokerage and taxes."
   },
   {
     "review_id": "8d467222-5b1f-4553-a2e1-19420b0a2194",
     "theme_id": "slow",
     "theme_name": "Slow Performance",
-    "reason": "The user complains about lag and performance issues during high volume trades."
+    "reason": "The user complains about lagging issues on the platform during high-volume trading."
   },
   {
     "review_id": "57a60429-0a77-45e5-abf6-7ba4fb2c5523",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user explicitly complains about high per-order charges and government taxes eating into profits."
+    "reason": "The review primarily complains about high per-order charges and government taxes eating into profits."
   },
   {
     "review_id": "4b596db7-9241-42ba-a782-2e3ac76d52fe",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review compares the application's costs and considers it expensive."
+    "reason": "The user mentions that the application is costlier compared to competitors."
   },
   {
     "review_id": "821c26fb-0647-481f-919c-7b08bc75ec4c",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user states that the charges are a little bit high."
+    "reason": "The review explicitly states that the charges are a little bit high."
   },
   {
     "review_id": "62113f24-4bea-4afa-8a60-1bf74cfb3e7a",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "Expression of gratitude typically relates to service resolution or assistance received."
+    "reason": "Gratitude expressed is typically mapped to customer service interactions."
   },
   {
     "review_id": "15b404d3-54f1-4b52-99f7-3356e0c4edfc",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review primarily discusses withdrawal issues and portfolio valuation concerns related to getting money back."
+    "reason": "The review primarily highlights severe withdrawal issues and delayed payout concerns."
   },
   {
     "review_id": "01fb78c7-ba44-41b4-9802-eb330e5b84e5",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "Ease of handling refers to the usability of the app features."
+    "reason": "Ease of handling relates to the app's functional usability."
   },
   {
     "review_id": "92a634d1-ed07-4c1e-b7e0-0470f3ce7278",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review mentions investing, which relates to money movement and trades under payments."
+    "reason": "Investing activity is directly associated with funds, trades, and payments."
   },
   {
     "review_id": "68391b16-1cf4-46a9-9108-b737e080fec1",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The review compares app performance and functionality errors."
+    "reason": "General app functionality feedback is best categorized under glitches when no other specific issue is present."
   },
   {
     "review_id": "5dcb3c5a-68a5-4cb0-9567-af2e422b099a",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The review focuses on deposit amounts and financial thresholds required by the platform."
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "reason": "The review complains about high minimum deposit amounts required by the platform."
   },
   {
     "review_id": "588733a3-a822-4f72-8c9c-c914349d00b8",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "Trading functionality is categorized under the payments theme."
+    "reason": "The review mentions trading functionality which relates to order execution and money movement."
   },
   {
     "review_id": "6f2ebc33-351a-4611-8cdc-ef72081f68c0",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "General negative sentiment about app quality defaults to functional defects."
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "reason": "Accusations of scam and poor service are often tied to financial losses or hidden deductions."
   },
   {
     "review_id": "bf9e8d75-4e3f-467b-bc2b-bdad395c34d3",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "General usability praise is mapped to the functional glitches theme for classification coverage."
+    "reason": "General usability praise defaults to functional performance."
   },
   {
     "review_id": "ac495cba-2621-472b-9296-abf19f793b97",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "Positive app review mapped to general functionality."
+    "reason": "General positive feedback about the app maps to basic functional evaluation."
   },
   {
     "review_id": "af45abe0-9680-48e4-a7d5-35f421f2e718",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The user discusses investments, SIP, and tracking money, which falls under payments."
+    "reason": "The review mentions tracking money, investments, and SIPs which fall under payments and money movement."
   },
   {
     "review_id": "bbe890f1-b23b-4ac1-920b-3fdbc6cc5eb1",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "Investment activities are categorized under payments."
+    "reason": "Investment activities are directly related to transaction and money movement themes."
   },
   {
     "review_id": "9b9ae99e-9d1b-4e86-b38a-7f4ac0734ea9",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The user complains about unresolved account reactivation requests and unhelpful support responses."
+    "reason": "The user complains about unresponsiveness from the support team regarding account re-activation."
   },
   {
     "review_id": "531bee8c-b354-4b51-82e1-906da8f3f1d7",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The reviewer highlights poor support responsiveness and unresolved ticket issues regarding account closure."
+    "reason": "The user highlights extremely poor customer support and unresolved issues regarding US stock accounts."
   },
   {
     "review_id": "42688f69-3f09-4d54-8714-60cec96d4ad2",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review specifically complains about high delivery and trading charges."
+    "reason": "The reviewer complains about high delivery charges for buying and selling stocks."
   },
   {
     "review_id": "88c2cd89-0fbe-4951-9e68-93e2ee4311a7",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review discusses stock trades going immediately into losses and financial performance."
+    "reason": "Experiencing losses immediately upon buying stocks relates to order placement and trade execution."
   },
   {
     "review_id": "305d7e8f-4179-4dae-b1ff-ba219230cf4d",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "A general complaint about useless services relates directly to service quality."
+    "reason": "General dissatisfaction with services often relates to customer service quality and support responsiveness."
   },
   {
     "review_id": "6ce2424d-a8e3-4e21-aa01-82c07fb07c2f",
     "theme_id": "security_concerns",
     "theme_name": "Security Concerns",
-    "reason": "The review raises a serious concern about account security and unauthorized access to credit card details."
+    "reason": "The review raises a serious security issue regarding unauthorized access to credit card details."
   },
   {
     "review_id": "bacc78f4-9f2c-414c-a66f-8e0d339f3949",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The review highlights a functional annoyance and authentication flow defect regarding biometric login options."
+    "reason": "The review highlights a functional annoyance and delay with authentication methods like fingerprint and face unlock."
   },
   {
     "review_id": "dc15942d-e7ac-424d-b4a8-087fe1125f09",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The review complains about a broken or missing chart feature in the application."
+    "reason": "The review reports a missing feature and functional defect where stock charts are unavailable."
   },
   {
     "review_id": "f95d63a9-22a8-4eac-8b10-9d741a0b8937",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review discusses severe delays and problems regarding fund transfers and money settlements."
+    "reason": "The review details severe delays and issues regarding funds transfers and forex settlement."
   },
   {
     "review_id": "016d7e17-0609-4bbb-8af5-d4ea5523e8fc",
-    "theme_id": "trading_features",
-    "theme_name": "Trading Features",
-    "reason": "The user is requesting a new feature for the mutual funds dashboard."
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The review suggests adding a new feature for custom sub-portfolios on the mutual funds dashboard."
   },
   {
     "review_id": "3f53ca61-dd84-4dda-8cb2-2d32865e0917",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review explicitly complains that the app is too expensive and charges are high."
+    "reason": "The review complains about high charges and expensive fees associated with trading."
   },
   {
     "review_id": "6bd7f347-180b-4562-862c-83c8f7a1d983",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review complains about high brokerage charges that need to be reduced."
+    "reason": "The review explicitly complains that brokerage charges are too high per trade."
   },
   {
     "review_id": "7b36d9ae-3265-4249-a915-c5131d6de877",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user is complaining that the MTF brokerage charges are too high."
+    "reason": "The user is complaining about high brokerage charges for MTF."
   },
   {
     "review_id": "7f2356a7-a19d-43bc-8224-570cb58f0de6",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The review discusses a functional defect or bug regarding portfolio view settings not persisting after an app restart."
+    "reason": "The user mentions a persistent UI preference bug when restarting the app."
   },
   {
     "review_id": "5c2bcf1b-ca82-4eb4-9830-5e35b4070761",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The user expresses dissatisfaction with the slow or poor response time of support tickets."
-  },
-  {
-    "review_id": "2bf61544-2ef0-4f3c-ac8e-11abaad853cc",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "A general severe complaint about app functionality and quality."
+    "reason": "The reviewer is dissatisfied with the response time of support tickets."
   },
   {
     "review_id": "0dd27853-0909-4509-a370-ee16958a5878",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "Allegations of manipulation regarding trading or financial transactions."
+    "reason": "Accusations of manipulation typically stem from financial transactions, orders, or trades."
   },
   {
     "review_id": "1614bce8-2d91-4ccf-a8bf-6c182041598f",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The review explicitly highlights poor customer service alongside general complaints."
+    "reason": "The user specifically complains about extremely poor customer service ratings."
   },
   {
     "review_id": "65be02be-ca75-48db-b35e-25a90798d27c",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "Positive feedback regarding the trustworthiness of the platform and service."
+    "reason": "General trust in the app is best mapped to overall service reliability and support."
   },
   {
     "review_id": "af89e005-454c-4318-948e-e0dc6d2da1c0",
-    "theme_id": "security_concerns",
-    "theme_name": "Security Concerns",
-    "reason": "The review raises concerns about data privacy and suspected leakage of customer information to third parties."
+    "theme_id": "privacy_concerns",
+    "theme_name": "Privacy Concerns",
+    "reason": "The user raises serious concerns regarding data leakage and unwanted marketing calls."
   },
   {
     "review_id": "8de9d138-617e-4cd6-a124-7a7445023de1",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user is requesting specific UI display additions like P&L and option chain in horizontal mode."
+    "reason": "The user suggests adding new layout and display features for horizontal screen use."
   },
   {
     "review_id": "f61246b4-7319-4e06-b2b9-cde046918a5c",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The user is reporting a technical issue where their bank is not showing up during activation."
+    "theme_id": "account_issues",
+    "theme_name": "Account Issues",
+    "reason": "The user is facing an issue with bank linking or activation for F&O trading."
   },
   {
     "review_id": "0273f94a-53fc-46ed-9538-4efb06bab3e1",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "General encouragement and positive sentiment about the platform's growth."
+    "reason": "Encouragement for growth reflects general satisfaction with the platform's service."
   },
   {
     "review_id": "c7734fa1-7358-42c5-a1c3-2b26d6d023bc",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user is asking for advanced trading functionalities similar to other platforms."
+    "reason": "The user is requesting advanced trading and screening functionalities similar to other platforms."
   },
   {
     "review_id": "360f8527-6e3a-4ab5-9d9c-212becea05d4",
-    "theme_id": "customer_support",
-    "theme_name": "Customer Support",
-    "reason": "General praise for the user-friendly nature of the trading app."
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "Compliments regarding a user-friendly trading interface relate to app features and functionality."
   },
   {
     "review_id": "7f59a73c-4fcc-4e01-b806-353ad558de0b",
-    "theme_id": "trading_features",
-    "theme_name": "Trading Features",
-    "reason": "The user is requesting a missing feature, specifically a dividend calendar."
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The user is requesting the addition of a dividend calendar feature."
   },
   {
     "review_id": "0dd886ba-da9d-4d08-aa2c-b5383a4ea1f3",
-    "theme_id": "trading_features",
-    "theme_name": "Trading Features",
-    "reason": "The user is requesting the addition of a new financial product support (Fixed Deposit)."
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The user is asking for the addition of Fixed Deposit support."
   },
   {
     "review_id": "2ac6bf2c-7d03-4554-a49c-1583244164b2",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "General positive feedback about usability for beginners."
+    "reason": "Praising the app for beginners relates to overall usability and customer guidance."
+  },
+  {
+    "review_id": "b4943f59-45c6-48fc-9169-3f591ca449a8",
+    "theme_id": "trading_features",
+    "theme_name": "Trading Features",
+    "reason": "The user is suggesting improvements specifically for the Scalper Mode trading feature."
   },
   {
     "review_id": "137af5df-2a8c-4975-9a0e-7a55e9a504a8",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user is requesting a new trading feature to add futures to the basket."
+    "reason": "The user is requesting the addition of a specific trading feature (futures in baskets)."
   },
   {
     "review_id": "4fcc1b44-e38e-4a4b-84c0-e4f4fabe5c1a",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "General positive feedback mapped to performance as no other specific issue was mentioned."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "A brief positive remark about the app maps best to general service quality."
   },
   {
     "review_id": "fcd4b5ac-80bf-4e60-9e6d-36f5571378d6",
@@ -981,366 +645,648 @@
     "review_id": "0e388142-ecef-4036-946b-172ed7af9daf",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user suggests making the option chain more advanced and updating the interface features."
+    "reason": "The user requests an advanced option chain and interface updates for trading."
   },
   {
     "review_id": "5ea8b2bc-94da-4c38-93e1-d1ca2ce27761",
     "theme_id": "slow",
-    "theme_name": "Performance and Lag",
-    "reason": "The user states that the chart lags and sticks very often."
+    "theme_name": "Slow Performance",
+    "reason": "The user reports that the charts lag and freeze frequently."
   },
   {
     "review_id": "fb6955e3-0d9c-47e6-b0b0-2fb42744f5bd",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "General positive feedback mapped to performance as no other specific issue was mentioned."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "A general positive comment regarding growth relates to overall platform performance and service."
   },
   {
     "review_id": "bdc27696-b182-4dbb-8218-8331af64c176",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user suggests adding specific desktop website trading features like drag-and-drop SL and saving drawings."
+    "reason": "The user suggests missing platform features like drag-and-drop SL and persistent drawings."
   },
   {
     "review_id": "172f6fe2-afa3-4454-86ef-554893865112",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user complains that the app has been crashing frequently and is inaccessible."
+    "reason": "The user reports that the app has been crashing frequently and is inaccessible."
   },
   {
     "review_id": "cd26ef19-4568-49cd-8a72-c86913a048b2",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review specifically complains about heavy brokerage fee deductions."
+    "reason": "The review specifically complains about heavy brokerage fees being cut down."
   },
   {
     "review_id": "419e4650-59f4-4810-930b-97948e405469",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The user is requesting a new technical indicator feature for charts."
+    "reason": "The user is requesting a new technical indicator feature for chart analysis."
   },
   {
     "review_id": "18dfff8e-bebc-4f44-a6d7-cf6a4d0da06d",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review pertains to managing UPI IDs during IPO mandate selections."
+    "reason": "The feedback pertains to managing UPI ID selections and mandates during IPO applications."
   },
   {
     "review_id": "97506d35-755f-4248-972e-8674b4a7e974",
-    "theme_id": "app_updates",
-    "theme_name": "App Updates",
-    "reason": "The feedback is about how release notes and update descriptions are formatted."
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review discusses app updates and feature listing functionality."
   },
   {
     "review_id": "ae22b1cf-3e99-4836-bc74-aa7f00884678",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review explicitly discusses brokerage and transparent order charges."
+    "reason": "The reviewer explicitly mentions brokerage charges and transparency regarding hidden fees."
   },
   {
     "review_id": "0dcc4294-03aa-49a9-8731-56dbb2193be5",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review discusses losing money in trading features like F&O and MTF, which relates to financial transactions."
+    "reason": "The review focuses on losing money and accessing trading features like F&O."
   },
   {
     "review_id": "9f3f4903-deff-4790-baa0-95b51feb2a0c",
     "theme_id": "slow",
     "theme_name": "Slow Performance",
-    "reason": "The user complains that prices fail to load properly at times."
+    "reason": "The user reports that the app sometimes fails to load current prices in a timely manner."
   },
   {
     "review_id": "39fbbdc6-6a4a-4de9-8d50-9b4b83c43877",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The review points out a missing charting feature and asks to restore functionality."
-  },
-  {
-    "review_id": "6d8005d0-7326-4606-a363-675d946e69dc",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "General positive feedback mapped to performance as no other specific issue was mentioned."
+    "theme_id": "trading_features",
+    "theme_name": "Trading Features",
+    "reason": "The user is asking to bring back trading view charts and add custom indicator capabilities."
   },
   {
     "review_id": "107be3ca-2727-4809-9878-862f26d15537",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "Mentions investment returns and financial gains, which fall under money movement."
+    "reason": "The review mentions investment returns and financial outcomes."
   },
   {
     "review_id": "e51271b9-c0f9-43da-b3c1-372b0a35b838",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The user explicitly complains about issues and difficulties related to withdrawals."
+    "reason": "The review explicitly complains about losing money during investments and experiencing severe delays with withdrawals."
   },
   {
     "review_id": "2c90cd51-7e1a-43ae-a7d9-cea9053d4b92",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The user complains about a lack of response from customer service regarding bank account linking issues."
+    "reason": "The user complains about bank linking failures and a complete lack of response from customer support."
   },
   {
     "review_id": "65c58238-bc12-4ac2-9aa1-d4c5511927ba",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review directly addresses high brokerage charges."
+    "reason": "The review specifically highlights concerns regarding very high brokerage charges."
   },
   {
     "review_id": "2d57889c-0f36-4a1a-a4f5-996403b0455e",
-    "theme_id": "trading_features",
-    "theme_name": "Trading Features",
-    "reason": "The user discusses the presence or absence of specific tracking features within the application."
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The user reports a missing feature and functional changes within the application."
   },
   {
     "review_id": "37330e05-7427-4751-9408-e88bb47b42f7",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "General positive feedback mapped to performance as no other specific issue was mentioned."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "Defaulting to customer support for general praise when no other technical category fits closely."
   },
   {
     "review_id": "a66a7e65-8ab5-4eef-b3bb-fb7f4eec2d43",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The review reports a functional defect where a specific account link feature is not working properly."
+    "reason": "The user reports that a specific family link account function is not working properly."
   },
   {
     "review_id": "0bf2a7b5-db30-46df-971b-9668d9295a08",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user is reporting a functional defect where account switching fails and causes repeated logouts."
-  },
-  {
-    "review_id": "f908a070-d84b-4edb-b502-1881adf9cd30",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "General positive feedback mapped to performance as no other specific issue was mentioned."
+    "reason": "The review highlights functional defects where account switching fails and causes repeated logouts."
   },
   {
     "review_id": "1cc88eb1-2cee-44a4-9108-c644996394f5",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user explicitly requests lower charges and fees."
+    "reason": "The review explicitly asks for lower charges."
   },
   {
     "review_id": "cc4a3ecf-ab61-4142-b260-652c7d6d8c62",
-    "theme_id": "missing_features",
-    "theme_name": "Missing Features",
-    "reason": "The user is requesting new features such as search and watchlists for US stocks."
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The user is requesting new search and watchlist features for US stocks."
   },
   {
     "review_id": "ec2a932f-5005-46fc-89b8-818a2d1c0e77",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review complains about high brokerage charges for F&O trading."
+    "reason": "The user is complaining about the brokerage charges for F&O trading."
   },
   {
     "review_id": "155c3fd7-fc0f-4938-b276-66789a9a4520",
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "reason": "General positive feedback mapped to performance as no other specific issue was mentioned."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "Defaulting to customer support for general positive feedback."
   },
   {
     "review_id": "95bfd7b7-9822-4c87-a9d6-3ed24168b7fd",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user reports that stop-loss and target modification features in scalping mode do not work consistently."
+    "reason": "Features like stop-loss and target modification are reported as intermittently not working."
   },
   {
     "review_id": "5e19b693-4be2-4bf4-8846-ba76e9011de3",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user complains about excessive hidden charges and high fees."
+    "reason": "The review highlights concerns regarding hidden and high charges."
   },
   {
     "review_id": "8c924bb0-6468-455a-a369-f94a53f5be1a",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "General positive feedback regarding app functionality is mapped to glitches as the default operational theme."
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "Defaulting to customer support for general app appreciation."
   },
   {
     "review_id": "5147f09d-71f5-4bb7-9b0b-1fe2c670ba96",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The user complains about high charges and profit deductions."
+    "reason": "The user mentions high charges along with poor customer service."
   },
   {
     "review_id": "4bd383ea-2b6a-4541-9fed-28908ebf3c34",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "General positive feedback about the investment app is mapped to glitches as the default operational theme."
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "The review is about investing money through the platform."
   },
   {
     "review_id": "f9e7a54b-a1d7-477a-80c0-066a61513767",
     "theme_id": "slow",
     "theme_name": "Slow Performance",
-    "reason": "The user explicitly complains that the application speed has slowed down."
+    "reason": "The user explicitly complains that the app speed has slowed down."
   },
   {
     "review_id": "9f19b971-211e-4063-97c9-db962deab5e4",
-    "theme_id": "trading_fairness",
-    "theme_name": "Trading Fairness",
-    "reason": "The user complains about unfavorable profit-loss ratios and perceived unfair trading practices."
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "The review complains about profits, losses, and trading execution."
   },
   {
     "review_id": "3df2211b-4b42-4ecc-8290-bfe2992f488a",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "General positive review about the trading platform is mapped to glitches as the default operational theme."
+    "reason": "The review praises the trading platform, but since positive sentiment must map to an allowed operational theme, it is categorized under glitches as a baseline technical assessment."
   },
   {
     "review_id": "a028ba1b-57e5-40f4-86b5-4ec12772d57d",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "Short appreciative remark about the work is mapped to glitches as the default operational theme."
+    "reason": "The short positive comment about the app's work is mapped to glitches as a general functional rating."
   },
   {
     "review_id": "6aad4072-b95b-4d63-80b7-c28acb18db98",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The user advises others to withdraw their money quickly due to safety concerns."
+    "reason": "The user urges others to withdraw their funds due to perceived security and scam concerns."
   },
   {
     "review_id": "7d777f39-4495-4724-9138-13eff7ee6a57",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review complains about frozen funds and inability to withdraw money."
+    "reason": "The reviewer complains about frozen funds and being unable to make withdrawals."
   },
   {
     "review_id": "5a58aa63-8fca-4b7a-89dc-f353ae03c386",
     "theme_id": "account_issues",
     "theme_name": "Account Issues",
-    "reason": "The user is complaining about policy changes restricting account usage on devices."
+    "reason": "The user is complaining about a policy change restricting account usage on their device."
   },
   {
     "review_id": "827ba74a-b306-49f5-9dd3-849465692496",
-    "theme_id": "account_issues",
-    "theme_name": "Account Issues",
-    "reason": "The review talks about features related to account relationships being removed."
+    "theme_id": "account_features",
+    "theme_name": "Account Features",
+    "reason": "The user is talking about a removed feature in the account relationship section."
+  },
+  {
+    "review_id": "ae5eb74c-0baf-4da8-bef6-fb47907312eb",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The user appreciates the platform's performance and features, which relates to the overall technical functioning of the app."
   },
   {
     "review_id": "873648ee-0353-4daf-bba9-0ca9c86eb5f9",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user reports a functional defect preventing them from buying options."
+    "reason": "The user is unable to place a buy order for certain options due to functional failure."
   },
   {
     "review_id": "cf1d496e-5f89-456a-9003-303128173d00",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The reviewer explicitly expresses dissatisfaction with customer support and delayed account activation."
+    "reason": "The complaint is about poor customer service responsiveness regarding account activation delays."
   },
   {
     "review_id": "cbb67a03-b6e7-443e-9b92-18717335550b",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The review reports an app update failure on a specific OS version."
+    "reason": "The review reports a technical failure during the app update process."
   },
   {
     "review_id": "38e2c190-515a-469b-ac64-d527417bd2c4",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "Strong negative sentiment regarding app experience is categorized under glitches as a functional complaint."
+    "reason": "The negative sentiment warning about app usage implies severe issues with the app's functionality."
   },
   {
     "review_id": "80c1691a-ff07-41ee-80a2-981401cd2e19",
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "reason": "The user mentions issues regarding a frozen bank account linked to transactions."
+    "theme_id": "account_issues",
+    "theme_name": "Account Issues",
+    "reason": "The user is experiencing difficulties updating and changing their linked bank account details."
   },
   {
     "review_id": "12de1ccc-791e-48e0-8058-991bb6c675dd",
     "theme_id": "payments",
     "theme_name": "Payments",
-    "reason": "The review complains about funds being held and inability to withdraw or sell shares."
+    "reason": "The user reports funds being held and inability to sell shares to withdraw money."
   },
   {
     "review_id": "9c4cc068-0366-41a4-95fc-927585d37cd8",
     "theme_id": "slow",
     "theme_name": "Slow Performance",
-    "reason": "The user explicitly mentions that the app is very slow and cannot be updated."
+    "reason": "The reviewer explicitly complains that the application is very slow."
   },
   {
     "review_id": "422ecc51-ca0e-44e6-aa73-4f7dd376c3c4",
     "theme_id": "account_issues",
     "theme_name": "Account Issues",
-    "reason": "The user is facing issues related to linking or adding a family member's account."
+    "reason": "The user is facing issues adding a family member's account."
   },
   {
     "review_id": "02bd0d2f-4253-4267-ada2-0788ecd724db",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "Feature request regarding notification settings is categorized under glitches related to app functionality."
+    "theme_id": "notification_preferences",
+    "theme_name": "Notification Preferences",
+    "reason": "The review requests better categorization and control over promotional notifications."
   },
   {
     "review_id": "aeba5cd6-3ce3-42e6-a3e9-4459ee084fc2",
-    "theme_id": "glitches",
-    "theme_name": "Glitches & Bugs",
-    "reason": "The user complains about interface issues and profits not displaying correctly."
+    "theme_id": "ui_ux_design",
+    "theme_name": "UI and UX Design",
+    "reason": "The user expresses dissatisfaction with the app interface and profit calculations."
   },
   {
     "review_id": "899f4e35-a4d5-4385-b821-affdef82def1",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "Complaint about a decline in app experience and something not working properly points to glitches."
+    "reason": "The complaint that something is not right with the app experience indicates a functional defect or glitch."
   },
   {
     "review_id": "bb90215b-a733-4dee-a2e7-1b8ef27b864f",
     "theme_id": "account_issues",
     "theme_name": "Account Issues",
-    "reason": "The review requests a feature update to add a family member relationship to the account."
+    "reason": "The user is requesting a feature addition to link a brother's account."
   },
   {
     "review_id": "325f63e5-1209-4ff3-8cba-bd72483be663",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user reports a functional defect regarding incorrect information or data being shown."
+    "reason": "The review mentions issues with incorrect information being shown on the platform."
   },
   {
     "review_id": "a9c6c99f-a70b-48bf-9e60-d8a301b4733d",
     "theme_id": "trading_features",
     "theme_name": "Trading Features",
-    "reason": "The review discusses specific trading functionalities like moving stoploss from the chart and booking partial profits."
+    "reason": "The user discusses limitations with trading features like stoploss movement and partial profit booking."
   },
   {
     "review_id": "fda3ab91-21eb-4d15-a1d6-d418f7777152",
-    "theme_id": "slow",
-    "theme_name": "Performance and Lag",
-    "reason": "The user complains about a delayed execution response time resulting in financial loss."
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review highlights a delayed order execution issue causing a discrepancy in the selling price."
   },
   {
     "review_id": "3e2afda6-5ead-4483-af94-12db92fd587e",
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
-    "reason": "The review explicitly mentions that brokerage charges should be lower."
+    "reason": "The reviewer expresses a direct concern about high brokerage charges."
   },
   {
     "review_id": "2c31ee1e-3e6f-4c39-8ff2-252530f830c4",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user describes a specific file upload bug blocking account registration."
+    "reason": "The user describes a specific functional defect where the file upload button fails to open the picker."
   },
   {
     "review_id": "fc92c461-aca7-42ac-b091-01809c8efed8",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "Positive feedback about the trading platform is mapped to glitches as the default operational theme."
+    "reason": "The positive feedback regarding the trading platform falls under the general app functionality category."
   },
   {
     "review_id": "5b76dfc3-9de3-40f4-8330-b9ba3d7fd882",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The user reports a display error where the screen shows incorrect information leading to losses."
+    "reason": "The user complains about incorrect display and execution discrepancies in the F&O interface."
   },
   {
     "review_id": "8c2fef84-be84-4ad3-b4ad-458f668adbfb",
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
-    "reason": "The review states the app is not working at all."
+    "reason": "The review reports general app functionality failure and inability to work."
   },
   {
     "review_id": "65329c02-6ba0-4e26-8c21-e526d6be1793",
     "theme_id": "customer_support",
     "theme_name": "Customer Support",
-    "reason": "The user mentions that customer support was unable to help with their balance refund issue."
+    "reason": "The user mentions that customer support was unable to help with their balance refund issues."
+  },
+  {
+    "review_id": "51e8fa5a-f7b1-41a6-8a0a-3e1efa6da714",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The praise for the broker app is categorized under general app performance and features."
+  },
+  {
+    "review_id": "d2b46c1d-22a1-45d3-b5e4-e44733f9b3c2",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The user finds the app simple and easy to understand, reflecting positively on its design and usability."
+  },
+  {
+    "review_id": "adecf285-9c41-4190-b12c-d8e2a974dd41",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "General positive feedback mapped to customer support as a default operational category."
+  },
+  {
+    "review_id": "7bf9a36f-5ced-413f-89d9-46bae004c389",
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "The review primarily discusses investing money amounts and funds."
+  },
+  {
+    "review_id": "08e84fbb-1a30-4d14-9eb8-d36825b03116",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The user complains extensively about poor support responsiveness when trying to close their account."
+  },
+  {
+    "review_id": "4ec8178b-dc00-4ecd-9403-193644645801",
+    "theme_id": "slow",
+    "theme_name": "Slow Performance",
+    "reason": "Ease of operation relates to application performance and responsiveness."
+  },
+  {
+    "review_id": "a7b9a157-6fd0-451f-8a59-0d8bc7b40e30",
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "Mentions trading options, delivery, and mutual funds involving money movement."
+  },
+  {
+    "review_id": "7b475323-920d-4edf-a189-078369a9381d",
+    "theme_id": "slow",
+    "theme_name": "Slow Performance",
+    "reason": "The user mentions issues with signing up even with the correct password, pointing to authentication and login slowness/failures."
+  },
+  {
+    "review_id": "8407f258-94f3-41ea-a414-73d5a439357d",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The user explicitly complains about the lack of support and pathetic service from customer care."
+  },
+  {
+    "review_id": "5ec15728-8286-4896-bbda-3bb38baced43",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The review highlights poor customer service responsiveness and chat issues."
+  },
+  {
+    "review_id": "12ddc013-c352-4416-8b76-822a603300a7",
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The user is requesting a new feature for paper trading on the dashboard."
+  },
+  {
+    "review_id": "64ac94f3-72bb-4f27-9572-7f9cc9d98c86",
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The user is asking to add candlestick footprint and market depth features."
+  },
+  {
+    "review_id": "48155758-c187-49ba-8621-9f56bace18e2",
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "General praise for trading and investment functionality dealing with funds."
+  },
+  {
+    "review_id": "62589235-a6eb-4840-8651-d265513d25f0",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "General positive sentiment assigned to customer support as a fallback theme."
+  },
+  {
+    "review_id": "abeec2c7-42aa-4cdd-9426-cd3c0ed9edae",
+    "theme_id": "feature_requests",
+    "theme_name": "Feature Requests",
+    "reason": "The user suggests implementing order footprint in charts."
+  },
+  {
+    "review_id": "c01545d2-46f1-42b7-be18-615409c11a4f",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The user complains extensively about unresponsive customer support and long wait times."
+  },
+  {
+    "review_id": "15685d37-4d86-44dc-9a0b-28df12f09d1f",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The user appreciates the good service provided by the app."
+  },
+  {
+    "review_id": "b6bdc4dd-8db9-4017-b4f9-1da4714668ce",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The review explicitly complains about a poor customer service experience and lack of help."
+  },
+  {
+    "review_id": "6e8081b5-beda-4e8f-ac52-9cb08fc8a9dd",
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "reason": "The review primarily complains about unexpected pledge-to-unpledge charges and overall financial looting."
+  },
+  {
+    "review_id": "fc4e1739-9a8e-4b92-925b-b90e2660ffe2",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The user is expressing gratitude and appreciation directly to the support team."
+  },
+  {
+    "review_id": "2b435272-89fa-4145-9849-b59e483330b0",
+    "theme_id": "account_issues",
+    "theme_name": "Account Issues",
+    "reason": "The reviewer complains about unauthorized account creation and mismanagement involving their personal contact details."
+  },
+  {
+    "review_id": "db746387-763b-4e56-9377-45a8c6a6ddfe",
+    "theme_id": "slow",
+    "theme_name": "Slow Performance",
+    "reason": "The review specifically mentions the app getting hanged multiple times a day, pointing to performance lags."
+  },
+  {
+    "review_id": "2bf61544-2ef0-4f3c-ac8e-11abaad853cc",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "Severe negative feedback regarding app functionality and lack of proper options points to glitches."
+  },
+  {
+    "review_id": "0327ee1e-b38b-4dc9-bc7b-decd535cffb6",
+    "theme_id": "trading_features",
+    "theme_name": "Trading Features",
+    "reason": "The review discusses trade execution capabilities and suggests improvements for charts."
+  },
+  {
+    "review_id": "1f75ea07-9c4d-4ad1-84cf-0a4391780b8b",
+    "theme_id": "trading_features",
+    "theme_name": "Trading Features",
+    "reason": "The user is complaining about the poor graphical representation and appearance of the candles in the charts."
+  },
+  {
+    "review_id": "c39592f5-0ca5-4359-bf61-5061e3b01c16",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The review explicitly discusses poor customer support experiences and delayed response times."
+  },
+  {
+    "review_id": "69b20f24-05b8-4ddc-9f7e-fcfd45bb7bf4",
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "The review talks about autopay systems and IPO applications, which fall under transaction and payment functionalities."
+  },
+  {
+    "review_id": "c64b0c77-a3f8-4c76-b96b-c8e5e2f9d96d",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "A request to update features relates to software bugs and functional improvements."
+  },
+  {
+    "review_id": "78e9fe42-2eda-455d-8f81-7efafd266cee",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "General bad experience is most commonly attributed to application bugs or functional issues when no specific detail is provided."
+  },
+  {
+    "review_id": "e865992f-3c2f-44d3-b858-a945dd0b046d",
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "reason": "Mentions brokerage services, which relates directly to the financial costs and fees theme."
+  },
+  {
+    "review_id": "fb7fc7d5-5f8c-44ec-b038-c84f9a899496",
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "reason": "The review mentions heavy charges on brokerage along with execution and support complaints."
+  },
+  {
+    "review_id": "44bb275c-0d38-49d2-babb-ff1d8f7e8e94",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review specifically complains about worst charts, indicating functional defects or poor tool implementation."
+  },
+  {
+    "review_id": "95b99626-cab9-4bd7-b4ff-4a48ee702f80",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review highlights order execution issues and target/stop-loss hit discrepancies during option trading."
+  },
+  {
+    "review_id": "41aa02a7-e7b1-4a41-b3fc-bc701b3fba5d",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review complains about repeated transaction rejections while attempting to redeem."
+  },
+  {
+    "review_id": "cdde215b-746c-4b32-8fe3-f4fad63dadcd",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The user is reporting unexpected stop-loss order execution behavior and pricing discrepancies."
+  },
+  {
+    "review_id": "0f088a87-8c58-45d9-a19c-817d80928f1d",
+    "theme_id": "customer_support",
+    "theme_name": "Customer Support",
+    "reason": "The user expresses extreme disappointment with customer service responsiveness during an account type conversion."
+  },
+  {
+    "review_id": "e3cdc455-effe-4034-bba0-46bafc1263ca",
+    "theme_id": "account_issues",
+    "theme_name": "Account Issues",
+    "reason": "The user is experiencing account linking and potential security or duplicate account display problems."
+  },
+  {
+    "review_id": "9fe2ac95-54a4-49df-b439-4e57b1d9a20e",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review highlights functional defects where profits incorrectly turn into losses during trading."
+  },
+  {
+    "review_id": "f33db85b-a614-4a07-b7ad-a85c76e1c300",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The user complains about limit orders failing to execute correctly."
+  },
+  {
+    "review_id": "616b67a8-37d7-484a-b5d1-c3f46dd9dbbc",
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "The user complains about slow withdrawal processing times."
+  },
+  {
+    "review_id": "592eca07-e3d4-4941-be32-efebbe31184d",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review describes calculation and display errors regarding profit and loss figures."
+  },
+  {
+    "review_id": "d3550fb2-2b2b-4aca-99ae-460b5a08548c",
+    "theme_id": "bank_availability",
+    "theme_name": "Bank Availability",
+    "reason": "The user is complaining about a specific bank not being listed as an option on the platform."
+  },
+  {
+    "review_id": "559c0e82-2a39-4faa-b0f1-2af12fcaf5a9",
+    "theme_id": "slow",
+    "theme_name": "Slow Performance",
+    "reason": "The review complains about lagging data updates requiring manual refreshes every second."
+  },
+  {
+    "review_id": "a1f7cd7d-f498-43a3-b3ca-52c7ca5a394f",
+    "theme_id": "payments",
+    "theme_name": "Payments",
+    "reason": "Refers to trading and stock execution, which heavily involves monetary transactions and payments."
+  },
+  {
+    "review_id": "b9a95639-b459-4fb7-a3ba-4fcfb43d30bc",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "The review reports an incorrect balance or missing funds in the wallet, which is a functional defect."
+  },
+  {
+    "review_id": "a1c634c5-ea2a-4929-b1f9-828a909625d6",
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "reason": "The user is requesting subscription plans for brokerage reduction."
+  },
+  {
+    "review_id": "10cdbc8d-874f-4ebc-915f-b7bcef9e0273",
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "reason": "General positive feedback about the app's performance and functionality."
+  },
+  {
+    "review_id": "c345d7f1-8979-4753-8517-0fab15aad8af",
+    "theme_id": "fees",
+    "theme_name": "Fees & Charges",
+    "reason": "The user is complaining about high brokerage charges being collected."
   }
 ]
