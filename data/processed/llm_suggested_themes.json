@@ -1,51 +1,31 @@
 {
-  "suggested_at": "2026-12-14T18:34:03.251880+00:00",
-  "theme_count": 16,
+  "suggested_at": "2026-12-21T10:07:05.597616+00:00",
+  "theme_count": 13,
   "themes": [
-    {
-      "theme_id": "account_issues",
-      "theme_name": "Account Issues",
-      "description": "Issues related to user profile verification, KYC processing, login credentials, and account settings."
-    },
-    {
-      "theme_id": "trading_features",
-      "theme_name": "Trading Features",
-      "description": "Requests and feedback regarding charting tools, indicators, and general trading functionality."
-    },
-    {
-      "theme_id": "ui_features",
-      "theme_name": "UI Features",
-      "description": "Requests and feedback regarding user interface features, organization, and display options."
-    },
-    {
-      "theme_id": "onboarding",
-      "theme_name": "Onboarding & Signup",
-      "description": "Feedback related to account creation, registration friction, and initial user onboarding."
-    },
-    {
-      "theme_id": "trading_limits",
-      "theme_name": "Trading Limits",
-      "description": "Feedback and complaints regarding trading restrictions, lot sizes, and order limits."
-    },
     {
       "theme_id": "security_concerns",
       "theme_name": "Security Concerns",
-      "description": "App privacy, data protection, and security feature requests."
-    },
-    {
-      "theme_id": "geographical_restrictions",
-      "theme_name": "Geographical Restrictions",
-      "description": "Complaints or inquiries regarding app availability, usage, or restrictions in different countries or locations."
+      "description": "App security, data privacy, scam risks, and unauthorized access issues."
     },
     {
       "theme_id": "feature_requests",
       "theme_name": "Feature Requests",
-      "description": "User requests for new functionalities, tools, or enhancements to the platform."
+      "description": "User suggestions and requests for new features, dashboards, or tools."
     },
     {
       "theme_id": "privacy_concerns",
       "theme_name": "Privacy Concerns",
-      "description": "Complaints related to data privacy, suspected data leaks, and receiving unwanted calls from third parties."
+      "description": "Complaints or concerns regarding data privacy, security, and unauthorized sharing of personal information."
+    },
+    {
+      "theme_id": "missing_features",
+      "theme_name": "Missing Features",
+      "description": "Requests and suggestions for new tools, indicators, or functionalities not currently present in the app."
+    },
+    {
+      "theme_id": "trading_features",
+      "theme_name": "Trading Features",
+      "description": "Feature requests and suggestions related to trading functionalities, options, and tools."
     },
     {
       "theme_id": "slow",
@@ -58,29 +38,34 @@
       "description": "Crashes, broken features, order placement errors, incorrect balances, and functional defects."
     },
     {
+      "theme_id": "account_issues",
+      "theme_name": "Account Issues",
+      "description": "Complaints or queries related to account access, verification, policy changes, and profile restrictions."
+    },
+    {
       "theme_id": "account_features",
       "theme_name": "Account Features",
-      "description": "Feedback and requests regarding user account settings, profiles, and associated features."
+      "description": "Feedback related to account settings, profile features, and user management options."
     },
     {
       "theme_id": "notification_preferences",
       "theme_name": "Notification Preferences",
-      "description": "Feedback and requests regarding app notifications, alerts, and promotional messages."
+      "description": "Feedback and feature requests regarding notification management and promotional alerts."
     },
     {
-      "theme_id": "ui_ux_design",
+      "theme_id": "ui_ux",
       "theme_name": "UI and UX Design",
-      "description": "Feedback regarding the user interface design, layout changes, and overall visual experience."
+      "description": "Complaints or suggestions regarding the user interface design, layout, and visual experience."
     },
     {
-      "theme_id": "bank_availability",
-      "theme_name": "Bank Availability",
-      "description": "Issues related to missing bank options or unsupported banks during linking."
+      "theme_id": "account_setup",
+      "theme_name": "Account Setup & Bank Linking",
+      "description": "Issues related to linking bank accounts, missing banking partners, and onboarding requirements."
     },
     {
-      "theme_id": "fees",
-      "theme_name": "Fees & Charges",
-      "description": "Brokerage, hidden charges, deductions, taxation concerns, and financial transparency."
+      "theme_id": "app_localization",
+      "theme_name": "App Localization",
+      "description": "Requests or issues related to language support, regional translations, and localization features."
     }
   ]
 }
