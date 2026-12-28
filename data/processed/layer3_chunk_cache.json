@@ -1110,107 +1110,107 @@
     ],
     "candidate_quotes": []
   },
-  "7a533a35073489104f338209c3ec38870d71cba8b9bbede4990dd9e4583d32d6": {
-    "theme_id": "payments",
-    "theme_name": "Payments",
-    "key_points": [
-      "Users reported significant delays and extended timelines with international USD transfers and forex deposits.",
-      "Concerns were raised regarding withdrawal issues, portfolio valuation accuracy, and delayed fund resolutions.",
-      "Requests were made to allow the removal of UPI IDs during the IPO application mandate selection process.",
-      "Some users noted that minimum deposit requirements for specific transactions, such as USD, are perceived as too high."
-    ],
-    "candidate_quotes": [
-      "When I initiated the transfer the app told 2 days... and I am yet to receive my money many days after my bank confirmed the transfer.",
-      "please give option for removing upi id from ipo application at the time of selection of upi id for mandate",
-      "1000 USD minimum deposit is too high"
-    ]
-  },
-  "7d99927d04e42ae619cd8f1958c4f064a5910cdfb02f1a980dd171c462b91a01": {
-    "theme_id": "fees",
-    "theme_name": "Fees & Charges",
-    "key_points": [
-      "Users frequently complain that buy, sell, and delivery charges are too high.",
-      "Brokerage fees for specific services like MTF are considered excessive compared to competitors.",
-      "Customers desire more transparent pricing without hidden fees shown during orders.",
-      "Some users report dissatisfaction with high per-trade brokerage costs."
-    ],
-    "candidate_quotes": [
-      "Annual Charges Nill Good but Buy, sell Delevery Charges High",
-      "brokerage charges needs to be reduced . it is like 50-60 ruppes pdr trade which is insane",
-      "brockarage etc A to Z charges should be without hidden charges in buy sell after before in order list"
-    ]
-  },
-  "13e25b82fd2e8d851e6059f200a45cdffa595654171a293c0811e6620a233924": {
-    "theme_id": "slow",
-    "theme_name": "Slow Performance",
-    "key_points": [
-      "Users reported execution delays and lag lasting over multiple days, leading to perceived financial losses.",
-      "Technical issues include charts freezing frequently during use.",
-      "Some users experienced instances where the application failed to load real-time pricing data."
-    ],
-    "candidate_quotes": [
-      "This app is getting slow in execution.",
-      "chart atakta h iska bhut jyada",
-      "some times app will not loading the present price"
-    ]
-  },
-  "57ba69ab6d0e4577851edad6b615542f89df5b3da08c60f908c8f85b5a1b0a7c": {
+  "032aad0e9ce93a26a3ba6e0feb2de6e577f08919ed32b5e30b08b45b1567c7d5": {
     "theme_id": "glitches",
     "theme_name": "Glitches & Bugs",
     "key_points": [
-      "Users reported multiple functionality failures including family link account management, account switching, and automatic logouts.",
-      "Critical trading features such as Quick Exit, Stop Loss (SL), Target (TG) modifications, and Scalping mode experience intermittent failures.",
-      "Technical issues hinder key processes like minor account registration due to unresponsive file upload buttons in the WebView.",
-      "In-app display discrepancies and delays in order execution lead to financial losses during trading."
+      "Users reported critical failures in core trading functions, including unresponsive Stop Loss, Take Profit, and quick exit options during active sessions.",
+      "Technical glitches prevented users from executing buy orders for specific options and caused severe trade execution delays resulting in financial loss.",
+      "Account linking features, such as family accounts and minor registration document uploads via WebView, experienced complete functional blockers.",
+      "App stability issues included installation failures on newer Android versions and intermittent app downtime."
     ],
     "candidate_quotes": [
-      "family account switching is not working keep logout",
-      "Scalping mode not showing SL and TG modification some time it s working some time",
-      "Bug blocking Minor Account registration: On the Proof of Minor's DOB screen inside the in-app Digio WebView, tapping Upload from files does nothing"
+      "there option for Quick exit and SL and TG set but it not working all time",
+      "it doesn't allow to take buy some options",
+      "tapping Upload from files does nothing - the Android file picker never opens"
     ]
   },
-  "23a0b1ec1669598c333b27bcd6546e77750402f3f9fbe30039f181cc0f4c77da": {
+  "0e7a64bd264c079496d0e75ebcc9d6dc5f3598d9ebc0c04af3d04ded6ce265f2": {
     "theme_id": "payments",
     "theme_name": "Payments",
     "key_points": [
-      "Users reported significant difficulties and delays when attempting to withdraw funds.",
-      "Complaints included funds being held, frozen, or made inaccessible.",
-      "Some customers expressed complete distrust regarding the safety of their invested capital."
+      "Users reported significant difficulties and delays when attempting to withdraw funds from the platform.",
+      "Concerns were raised regarding funds being placed on hold or accounts being frozen.",
+      "Mixed experiences regarding overall financial returns and investment outcomes were noted."
     ],
     "candidate_quotes": [
       "withdrawal is also lose your patience.",
       "apke paise frozen kar denge aap paise apni withdrawal nahi kar sake",
-      "aapka pura rupees hold kar dega"
+      "aapka pura rupees hold kar dega aap daily loss me jaoge or apna share sell nhi kar paoge"
     ]
   },
-  "55b0bc1c7ff98e2f038fe6f7525468ecad81b54bfede456a81536cff437d0203": {
+  "7a296638aefc9a52d35ca4f25c53daf595ed12ecfb5b9be270deba9601a9126b": {
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
     "key_points": [
-      "Users frequently report that brokerage fees and trading charges are too high.",
-      "Several customers requested reductions in F&O trading brokerage and overall fees.",
-      "Complaints mention unexpected or hidden charges impacting profitability.",
-      "High fee concerns are sometimes compounded by dissatisfaction with customer service."
+      "Users frequently report that brokerage fees and charges are too high, particularly for intraday and F&O trading.",
+      "Several customers mention unexpected or hidden charges impacting their overall trading profitability.",
+      "Multiple reviewers request a reduction in brokerage rates to make trading more accessible for smaller investors.",
+      "High auto square-off fees are highlighted as a significant barrier to making profits."
     ],
     "candidate_quotes": [
       "very high brokarage",
       "Too many hidden and high charges now.",
-      "High charge with poor customer service also deducted all the profits"
+      "charges very high brokerage on intraday trades and also very high auto square off charges"
     ]
   },
-  "622f0d941f2ca478ca5d299ede5edf9b9537e45d9119e4f6ded5d1d0db8ee6bf": {
+  "0f5c1adcdbcea26537a6ca042db2188d2e55c8a715bb2c867e6df9cf33717954": {
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "key_points": [
+      "Users reported frequent app freezing and hanging multiple times a day.",
+      "Data refreshing issues and failure to open option chains after updates were noted.",
+      "Discrepancies in profit and loss calculations, order execution prices, and limit order behaviors were highlighted.",
+      "Chart performance and SL-L (Stop Loss Limit) order execution across different exchanges caused user frustration."
+    ],
+    "candidate_quotes": [
+      "The app is getting hanged multiple times a day",
+      "after app update data is not refreshing in fno option chain is not open",
+      "the position p&l don't show actual proft and loss"
+    ]
+  },
+  "b939ec9299fefa884c375aa6397ae2ceb214bb20be5be0575e2750875044f6cf": {
+    "theme_id": "glitches",
+    "theme_name": "Glitches & Bugs",
+    "key_points": [
+      "Users reported critical trading errors, such as Stop Loss triggers executing at significantly worse prices than set, resulting in financial losses.",
+      "Technical glitches affecting charts, including missing historical candles despite recent app updates and removed graph indices during account switching.",
+      "UI navigation and functional defects, such as missing back options during account creation, non-functional net worth tabs, and unexplained portfolio value drops.",
+      "Customer support dissatisfaction regarding technical issues, with users reporting that support tickets are closed without proper resolution."
+    ],
+    "candidate_quotes": [
+      "Stop Loss Trigger was set at 5% but it got triggered at 30%.",
+      "Networth tab on my profile is not working.",
+      "Combined Basket Target & SL Set open not available."
+    ]
+  },
+  "b9b49f2990daf6e33d3dfb19300bca324f880dd5431405c565d634cea3228b89": {
+    "theme_id": "trading_features",
+    "theme_name": "Trading Features",
+    "key_points": [
+      "Users requested advanced trading features like basket orders, SIP baskets, and a kill switch for risk management.",
+      "Requests include adding stop-loss options during entry for index derivatives and extending commodity trading hours to match competitors.",
+      "Suggestions were made to improve charting capabilities to match rival platforms.",
+      "A user requested the ability to clone the app or manage multiple accounts simultaneously without switching."
+    ],
+    "candidate_quotes": [
+      "Please introduce a Kill Switch feature for F&O trading, like other trading platforms.",
+      "Like Dhan Trigger basket and sip basket features. It will be great features please look into that.",
+      "Chart ko aur improve Karen upstox or Sahi ki tarah"
+    ]
+  },
+  "6cf28663a928b2083039fb84eb3ec2467682b728af089a2d16218fc0156c7e61": {
     "theme_id": "fees",
     "theme_name": "Fees & Charges",
     "key_points": [
-      "Multiple users consider the brokerage fees and overall charges to be excessively high compared to competitors.",
-      "Some customers request lower charges, specifically noting that they are beginners learning the platform.",
-      "A few users appreciate the absence of monthly app maintenance fees and the ease of use.",
-      "Comparisons with other platforms indicate that users perceive the levied amounts as comparatively expensive."
+      "Users complain that brokerage fees and trading charges are excessively high compared to competitors.",
+      "Concerns were raised about unexpected and hidden charges, including unexplained balance deductions.",
+      "Additional costs like MTF charges at 0.1 percent per trade contribute to dissatisfaction."
     ],
     "candidate_quotes": [
-      "high brokerage charges",
-      "they charged more amount as compared to zarodha and other.",
-      "heavy charges. charges too much."
+      "the brokerage fees is too high",
+      "hidden charges laga rha h",
+      "it is the most expensive discount trader"
     ]
   }
 }

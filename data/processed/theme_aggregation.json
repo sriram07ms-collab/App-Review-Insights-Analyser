@@ -12,42 +12,23 @@
       "week_start_date": "2025-11-03",
       "week_end_date": "2025-11-09",
       "theme_counts": {
-        "payments": 1
+        "account_issues": 1
       },
       "total_reviews": 1
-    },
-    {
-      "week_start_date": "2026-11-23",
-      "week_end_date": "2026-11-29",
-      "theme_counts": {
-        "customer_support": 7,
-        "payments": 13,
-        "slow": 8,
-        "glitches": 8,
-        "fees": 9,
-        "security_concerns": 1,
-        "feature_requests": 1,
-        "privacy_concerns": 1,
-        "missing_features": 3,
-        "trading_features": 5
-      },
-      "total_reviews": 56
     },
     {
       "week_start_date": "2026-11-30",
       "week_end_date": "2026-12-06",
       "theme_counts": {
-        "payments": 7,
+        "payments": 11,
         "customer_support": 3,
-        "fees": 6,
-        "trading_features": 2,
-        "slow": 5,
-        "glitches": 16,
-        "missing_features": 1,
-        "account_issues": 4,
+        "fees": 7,
         "account_features": 1,
-        "notification_preferences": 1,
-        "ui_ux": 1
+        "glitches": 14,
+        "trading_features": 2,
+        "slow": 3,
+        "account_issues": 5,
+        "notification_preferences": 1
       },
       "total_reviews": 47
     },
@@ -55,15 +36,14 @@
       "week_start_date": "2026-12-07",
       "week_end_date": "2026-12-13",
       "theme_counts": {
+        "fees": 6,
+        "payments": 7,
         "glitches": 17,
-        "payments": 8,
-        "customer_support": 10,
-        "slow": 1,
-        "feature_requests": 2,
-        "fees": 5,
+        "customer_support": 9,
+        "slow": 2,
+        "trading_features": 4,
         "account_issues": 2,
-        "trading_features": 2,
-        "account_setup": 1
+        "bank_integration": 1
       },
       "total_reviews": 48
     },
@@ -71,81 +51,90 @@
       "week_start_date": "2026-12-14",
       "week_end_date": "2026-12-20",
       "theme_counts": {
-        "slow": 3,
-        "customer_support": 7,
-        "glitches": 9,
+        "glitches": 12,
+        "customer_support": 5,
         "fees": 8,
-        "account_issues": 4,
-        "payments": 3,
-        "missing_features": 2,
-        "trading_features": 5,
-        "app_localization": 1
+        "trading_features": 6,
+        "payments": 2,
+        "account_issues": 3,
+        "app_localization": 1,
+        "feature_requests": 3,
+        "slow": 1
       },
-      "total_reviews": 42
+      "total_reviews": 41
+    },
+    {
+      "week_start_date": "2026-12-21",
+      "week_end_date": "2026-12-27",
+      "theme_counts": {
+        "customer_support": 18,
+        "payments": 4,
+        "fees": 6,
+        "trading_experience": 2,
+        "app_features": 1,
+        "glitches": 9,
+        "slow": 6,
+        "feature_request": 1,
+        "account_issues": 1,
+        "trading_features": 1,
+        "feature_requests": 2
+      },
+      "total_reviews": 51
     }
   ],
   "overall_counts": {
-    "glitches": 51,
-    "payments": 32,
-    "customer_support": 27,
-    "slow": 17,
-    "fees": 28,
-    "security_concerns": 1,
-    "feature_requests": 3,
-    "privacy_concerns": 1,
-    "missing_features": 6,
-    "trading_features": 14,
-    "account_issues": 10,
+    "glitches": 53,
+    "account_issues": 12,
+    "payments": 24,
+    "customer_support": 35,
+    "fees": 27,
     "account_features": 1,
+    "trading_features": 13,
+    "slow": 12,
     "notification_preferences": 1,
-    "ui_ux": 1,
-    "account_setup": 1,
-    "app_localization": 1
+    "bank_integration": 1,
+    "app_localization": 1,
+    "feature_requests": 5,
+    "trading_experience": 2,
+    "app_features": 1,
+    "feature_request": 1
   },
   "top_themes": [
     {
       "theme_id": "glitches",
-      "count": 51
-    },
-    {
-      "theme_id": "payments",
-      "count": 32
-    },
-    {
-      "theme_id": "fees",
-      "count": 28
+      "count": 53
     },
     {
       "theme_id": "customer_support",
+      "count": 35
+    },
+    {
+      "theme_id": "fees",
       "count": 27
     },
     {
-      "theme_id": "slow",
-      "count": 17
+      "theme_id": "payments",
+      "count": 24
     },
     {
       "theme_id": "trading_features",
-      "count": 14
+      "count": 13
     },
     {
       "theme_id": "account_issues",
-      "count": 10
+      "count": 12
     },
     {
-      "theme_id": "missing_features",
-      "count": 6
+      "theme_id": "slow",
+      "count": 12
     },
     {
       "theme_id": "feature_requests",
-      "count": 3
+      "count": 5
     },
     {
-      "theme_id": "security_concerns",
-      "count": 1
-    },
-    {
-      "theme_id": "privacy_concerns",
-      "count": 1
+      "theme_id": "trading_experience",
+      "count": 2
     },
     {
       "theme_id": "account_features",
@@ -156,15 +145,19 @@
       "count": 1
     },
     {
-      "theme_id": "ui_ux",
-      "count": 1
-    },
-    {
-      "theme_id": "account_setup",
+      "theme_id": "bank_integration",
       "count": 1
     },
     {
       "theme_id": "app_localization",
+      "count": 1
+    },
+    {
+      "theme_id": "app_features",
+      "count": 1
+    },
+    {
+      "theme_id": "feature_request",
       "count": 1
     }
   ]
